@@ -1,0 +1,7 @@
+[
+  {
+    "Config": "config.json",
+    "RepoTags": ["snmp-olt-zte:latest"],
+    "Layers": ["layer.tar"]
+  }
+]

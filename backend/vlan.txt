@@ -1,0 +1,13 @@
+*************************************************************************
+Welcome to ZXAN product C320 of ZTE Corporation
+*************************************************************************
+
+Last login time is 08.15.2026-00:34:55-UTC, 0 authentication failures happened s
+ince that time.
+% The password is not strong, please change the password.
+
+ZXAN#enable
+ZXAN#show vlan
+%Error 20203: Incomplete command.
+ZXAN#exit
+The configuration is changed,confirm to logout without saving? [yes/no]:

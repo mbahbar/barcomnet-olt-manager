@@ -1,0 +1,1209 @@
+Manufacturer:ALCL
+ProductClass:G-0425G-H
+SerialNumber:ALCLFE2433F6
+HWVer:3TN01428BCAA
+SWVer:3TN00702HJMI96
+IP:192.168.1.254
+
+[err] <131>1 2026-01-01T06:59:05.131161-05:00 AONT show_wan_status_web_app.cgi 2694 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T06:59:05.136403-05:00 AONT show_wan_status_web_app.cgi 2694 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:05.931803-05:00 AONT show_wan_status_web_app.cgi 2771 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T06:59:05.935803-05:00 AONT show_wan_status_web_app.cgi 2771 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:05.983063-05:00 AONT statistics_status_web_app.cgi 2780 - - RBAC:USER TYPE : 0 cgi statistics_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:05.984187-05:00 AONT wan_config_glb_status_web_app.cgi 2773 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:05.987211-05:00 AONT wan_config_glb_status_web_app.cgi 2773 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:05.990336-05:00 AONT statistics_status_web_app.cgi 2780 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:06.051879-05:00 AONT show_wan_status_web_app.cgi 2775 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv6   
+[err] <131>1 2026-01-01T06:59:06.055800-05:00 AONT show_wan_status_web_app.cgi 2775 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:17.752380-05:00 AONT show_wan_status_web_app.cgi 2925 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T06:59:17.755425-05:00 AONT show_wan_status_web_app.cgi 2925 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:18.559486-05:00 AONT statistics_status_web_app.cgi 2995 - - RBAC:USER TYPE : 0 cgi statistics_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:18.591111-05:00 AONT statistics_status_web_app.cgi 2995 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:18.597933-05:00 AONT wan_config_glb_status_web_app.cgi 2997 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:18.601687-05:00 AONT wan_config_glb_status_web_app.cgi 2997 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:18.608636-05:00 AONT show_wan_status_web_app.cgi 3003 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T06:59:18.612681-05:00 AONT show_wan_status_web_app.cgi 3003 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:18.629860-05:00 AONT show_wan_status_web_app.cgi 2998 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv6   
+[err] <131>1 2026-01-01T06:59:18.636982-05:00 AONT show_wan_status_web_app.cgi 2998 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:20.088670-05:00 AONT device_home_nw_client_status_web_app.cgi 3126 - - RBAC:USER TYPE : 0 cgi device_home_nw_client_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:20.094948-05:00 AONT device_home_nw_client_status_web_app.cgi 3126 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:20.104735-05:00 AONT dashboard_status_web_app.cgi 3130 - - RBAC:USER TYPE : 0 cgi dashboard_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:20.108099-05:00 AONT dashboard_status_web_app.cgi 3130 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:20.121080-05:00 AONT radio_receiver_status_web_app.cgi 3125 - - RBAC:USER TYPE : 0 cgi radio_receiver_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:20.124624-05:00 AONT radio_receiver_status_web_app.cgi 3125 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:20.132352-05:00 AONT radio_receiver_status_web_app.cgi 3125 - - RBAC: ERROR: Authentication failed for user!!!  
+[err] <131>1 2026-01-01T06:59:23.739789-05:00 AONT overview_status_web_app.cgi 3289 - - RBAC:USER TYPE : 0 cgi overview_status_web_app.cgi?cache   
+[err] <131>1 2026-01-01T06:59:23.743588-05:00 AONT overview_status_web_app.cgi 3289 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:23.761103-05:00 AONT overview_status_web_app.cgi 3289 - - [cgi-webapp]: Starting overview_status_web_app.cgi >>>  
+[err] <131>1 2026-01-01T06:59:23.761712-05:00 AONT overview_status_web_app.cgi 3289 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:23.762524-05:00 AONT overview_status_web_app.cgi 3289 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:23.763170-05:00 AONT overview_status_web_app.cgi 3289 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:23.763780-05:00 AONT overview_status_web_app.cgi 3289 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:23.764395-05:00 AONT overview_status_web_app.cgi 3289 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:26.656032-05:00 AONT overview_status_web_app.cgi 3331 - - RBAC:USER TYPE : 0 cgi overview_status_web_app.cgi?cache   
+[err] <131>1 2026-01-01T06:59:26.659387-05:00 AONT overview_status_web_app.cgi 3331 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:26.676401-05:00 AONT overview_status_web_app.cgi 3331 - - [cgi-webapp]: Starting overview_status_web_app.cgi >>>  
+[err] <131>1 2026-01-01T06:59:26.677011-05:00 AONT overview_status_web_app.cgi 3331 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:26.677626-05:00 AONT overview_status_web_app.cgi 3331 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:26.678231-05:00 AONT overview_status_web_app.cgi 3331 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:26.678834-05:00 AONT overview_status_web_app.cgi 3331 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:26.679443-05:00 AONT overview_status_web_app.cgi 3331 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:29.725538-05:00 AONT overview_status_web_app.cgi 3367 - - RBAC:USER TYPE : 0 cgi overview_status_web_app.cgi?cache   
+[err] <131>1 2026-01-01T06:59:29.728902-05:00 AONT overview_status_web_app.cgi 3367 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:29.745150-05:00 AONT overview_status_web_app.cgi 3367 - - [cgi-webapp]: Starting overview_status_web_app.cgi >>>  
+[err] <131>1 2026-01-01T06:59:29.745760-05:00 AONT overview_status_web_app.cgi 3367 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:29.746375-05:00 AONT overview_status_web_app.cgi 3367 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:29.746983-05:00 AONT overview_status_web_app.cgi 3367 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:29.747588-05:00 AONT overview_status_web_app.cgi 3367 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:29.748199-05:00 AONT overview_status_web_app.cgi 3367 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:32.708422-05:00 AONT overview_status_web_app.cgi 3450 - - RBAC:USER TYPE : 0 cgi overview_status_web_app.cgi?cache   
+[err] <131>1 2026-01-01T06:59:32.711804-05:00 AONT overview_status_web_app.cgi 3450 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:32.727924-05:00 AONT overview_status_web_app.cgi 3450 - - [cgi-webapp]: Starting overview_status_web_app.cgi >>>  
+[err] <131>1 2026-01-01T06:59:32.728536-05:00 AONT overview_status_web_app.cgi 3450 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:32.729145-05:00 AONT overview_status_web_app.cgi 3450 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:32.729744-05:00 AONT overview_status_web_app.cgi 3450 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:32.730346-05:00 AONT overview_status_web_app.cgi 3450 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:32.730975-05:00 AONT overview_status_web_app.cgi 3450 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:35.666097-05:00 AONT overview_status_web_app.cgi 3496 - - RBAC:USER TYPE : 0 cgi overview_status_web_app.cgi?cache   
+[err] <131>1 2026-01-01T06:59:35.668802-05:00 AONT overview_status_web_app.cgi 3496 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:35.684596-05:00 AONT overview_status_web_app.cgi 3496 - - [cgi-webapp]: Starting overview_status_web_app.cgi >>>  
+[err] <131>1 2026-01-01T06:59:35.685205-05:00 AONT overview_status_web_app.cgi 3496 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:35.685818-05:00 AONT overview_status_web_app.cgi 3496 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:35.686425-05:00 AONT overview_status_web_app.cgi 3496 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:35.687037-05:00 AONT overview_status_web_app.cgi 3496 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:35.687644-05:00 AONT overview_status_web_app.cgi 3496 - - >>>> [cgi-webapp]: overview cache File not exists <<<<   
+[err] <131>1 2026-01-01T06:59:35.967851-05:00 AONT overview_status_web_app.cgi 3529 - - RBAC:USER TYPE : 0 cgi overview_status_web_app.cgi?nocache   
+[err] <131>1 2026-01-01T06:59:35.970557-05:00 AONT overview_status_web_app.cgi 3529 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:35.986133-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: Starting overview_status_web_app.cgi >>>  
+[err] <131>1 2026-01-01T06:59:35.986714-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: ntwtopo_cfg >>>  
+[err] <131>1 2026-01-01T06:59:36.016564-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: device_info >>>  
+[err] <131>1 2026-01-01T06:59:37.578529-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: lan_ether  >>>  
+[err] <131>1 2026-01-01T06:59:37.604264-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]:  network_map  >>>  
+[err] <131>1 2026-01-01T06:59:37.611274-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]:  pon_status  >>>  
+[err] <131>1 2026-01-01T06:59:37.618983-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: get_wlan_name >>> !!!  
+[err] <131>1 2026-01-01T06:59:37.670935-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: device_detail  >>>  
+[err] <131>1 2026-01-01T06:59:37.670935-05:00 AONT overview_status_web_app.cgi 3529 - - >>>> [cgi-webapp] Enters - get_device_details() >>>  
+[err] <131>1 2026-01-01T06:59:37.940447-05:00 AONT overview_status_web_app.cgi 3529 - - >>>> [cgi-webapp] read_output_client_file()   
+[err] <131>1 2026-01-01T06:59:37.940447-05:00 AONT overview_status_web_app.cgi 3529 - - >>>> [cgi-webapp] Entered in to read_output_file function <<<<  
+[err] <131>1 2026-01-01T06:59:37.940447-05:00 AONT overview_status_web_app.cgi 3529 - - >>>> [cgi-webapp]: File exists in output folder as expected <<<<  
+[err] <131>1 2026-01-01T06:59:37.940447-05:00 AONT overview_status_web_app.cgi 3529 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T06:59:37.940447-05:00 AONT overview_status_web_app.cgi 3529 - - >>>> [cgi-webapp] read_output_client_file() !!!   
+[err] <131>1 2026-01-01T06:59:37.940447-05:00 AONT overview_status_web_app.cgi 3529 - - >>>> [cgi-webapp] Exit - get_device_details() !!!  
+[err] <131>1 2026-01-01T06:59:37.940447-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: wlan_status_glb >>>  
+[err] <131>1 2026-01-01T06:59:38.416721-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: lan_ifip  >>>  
+[err] <131>1 2026-01-01T06:59:38.418878-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: delegated_prefix  >>>  
+[err] <131>1 2026-01-01T06:59:38.480932-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: sntp_status  >>>  
+[err] <131>1 2026-01-01T06:59:38.489497-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: wan_status: SSID & lan_ether info  >>>  
+[err] <131>1 2026-01-01T06:59:38.704796-05:00 AONT overview_status_web_app.cgi 3529 - - Failed to get MLOEnabled from Datamodel  
+[err] <131>1 2026-01-01T06:59:38.705418-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: wireless2_info  >>>  
+[err] <131>1 2026-01-01T06:59:38.997697-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: wireless5_info  >>>  
+[err] <131>1 2026-01-01T06:59:39.270805-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: mesh_info  >>>  
+[err] <131>1 2026-01-01T06:59:39.368331-05:00 AONT overview_status_web_app.cgi 3529 - - [cgi-webapp]: Successfully Exit of overview_status_web_app.cgi !!!  
+[err] <131>1 2026-01-01T06:59:41.305733-05:00 AONT pon_status_web_app.cgi 3594 - - RBAC:USER TYPE : 0 cgi pon_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:41.308533-05:00 AONT pon_status_web_app.cgi 3594 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:44.624244-05:00 AONT wan_config_glb_status_web_app.cgi 3683 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:44.626930-05:00 AONT wan_config_glb_status_web_app.cgi 3683 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:47.877934-05:00 AONT show_wan_status_web_app.cgi 3734 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T06:59:47.881843-05:00 AONT show_wan_status_web_app.cgi 3734 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:48.031760-05:00 AONT wan_config_glb_status_web_app.cgi 3735 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:48.035702-05:00 AONT wan_config_glb_status_web_app.cgi 3735 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:48.072565-05:00 AONT statistics_status_web_app.cgi 3738 - - RBAC:USER TYPE : 0 cgi statistics_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:48.076181-05:00 AONT statistics_status_web_app.cgi 3738 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:48.103394-05:00 AONT show_wan_status_web_app.cgi 3730 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv6   
+[err] <131>1 2026-01-01T06:59:48.107097-05:00 AONT show_wan_status_web_app.cgi 3730 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:51.460952-05:00 AONT device_status_web_app.cgi 3876 - - RBAC:USER TYPE : 0 cgi device_status_web_app.cgi?getroot   
+[err] <131>1 2026-01-01T06:59:51.462595-05:00 AONT device_status_web_app.cgi 3876 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:51.566461-05:00 AONT pon_status_web_app.cgi 3882 - - RBAC:USER TYPE : 0 cgi pon_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:51.567417-05:00 AONT pon_status_web_app.cgi 3882 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:53.000881-05:00 AONT wan_config_glb_status_web_app.cgi 3973 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:53.003887-05:00 AONT wan_config_glb_status_web_app.cgi 3973 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:55.273138-05:00 AONT statistics_status_web_app.cgi 4031 - - RBAC:USER TYPE : 0 cgi statistics_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:55.282341-05:00 AONT wan_config_glb_status_web_app.cgi 4033 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:55.282341-05:00 AONT wan_config_glb_status_web_app.cgi 4033 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:55.282341-05:00 AONT statistics_status_web_app.cgi 4031 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:55.288993-05:00 AONT show_wan_status_web_app.cgi 4036 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T06:59:55.299741-05:00 AONT show_wan_status_web_app.cgi 4036 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:55.299741-05:00 AONT show_wan_status_web_app.cgi 4035 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv6   
+[err] <131>1 2026-01-01T06:59:55.299741-05:00 AONT show_wan_status_web_app.cgi 4035 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T06:59:58.591619-05:00 AONT wan_config_glb_status_web_app.cgi 4173 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T06:59:58.594473-05:00 AONT wan_config_glb_status_web_app.cgi 4173 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:08.960097-05:00 AONT show_wan_status_web_app.cgi 4303 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T07:00:08.963501-05:00 AONT show_wan_status_web_app.cgi 4303 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:08.986243-05:00 AONT wan_config_glb_status_web_app.cgi 4295 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:08.989210-05:00 AONT wan_config_glb_status_web_app.cgi 4295 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:08.998668-05:00 AONT statistics_status_web_app.cgi 4293 - - RBAC:USER TYPE : 0 cgi statistics_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:09.002063-05:00 AONT statistics_status_web_app.cgi 4293 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:09.015979-05:00 AONT show_wan_status_web_app.cgi 4296 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv6   
+[err] <131>1 2026-01-01T07:00:09.020165-05:00 AONT show_wan_status_web_app.cgi 4296 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:38.058483-05:00 AONT lan_ipv4_status_web_app.cgi 4638 - - RBAC:USER TYPE : 0 cgi lan_ipv4_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:38.062048-05:00 AONT lan_ipv4_status_web_app.cgi 4638 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:38.134431-05:00 AONT wan_config_glb_status_web_app.cgi 4644 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:38.138110-05:00 AONT wan_config_glb_status_web_app.cgi 4644 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:41.645362-05:00 AONT lan_ipv6_status_web_app.cgi 4776 - - RBAC:USER TYPE : 0 cgi lan_ipv6_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:41.648171-05:00 AONT lan_ipv6_status_web_app.cgi 4776 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:41.846891-05:00 AONT syslog 4776 - - Getting prefix data 0 WANDelegated pon_20_0_1  4 86400  
+[err] <131>1 2026-01-01T07:00:44.149704-05:00 AONT lan_status_web_app.cgi 4812 - - RBAC:USER TYPE : 0 cgi lan_status_web_app.cgi?lan   
+[err] <131>1 2026-01-01T07:00:44.153137-05:00 AONT lan_status_web_app.cgi 4812 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:45.007176-05:00 AONT statistics_status_web_app.cgi 4845 - - RBAC:USER TYPE : 0 cgi statistics_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:45.010020-05:00 AONT statistics_status_web_app.cgi 4845 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:46.572881-05:00 AONT wan_config_glb_status_web_app.cgi 4882 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:46.579574-05:00 AONT wan_config_glb_status_web_app.cgi 4882 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:46.656811-05:00 AONT wlan_config_status_web_app.cgi 4892 - - RBAC:USER TYPE : 0 cgi wlan_config_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:46.660719-05:00 AONT wlan_config_status_web_app.cgi 4892 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:46.691688-05:00 AONT wlan_config_status_web_app.cgi 4903 - - RBAC:USER TYPE : 0 cgi wlan_config_status_web_app.cgi?v=11ac   
+[err] <131>1 2026-01-01T07:00:46.696008-05:00 AONT wlan_config_status_web_app.cgi 4903 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:47.782624-05:00 AONT wlan_config_status_web_app.cgi 4892 - - [cgi-webapp]: Network Optmize Allow_TDWR_CAC Failed to get from DM  
+[alert] <129>1 2026-01-01T07:00:48.662920-05:00 AONT syslog 4892 - - [wlan_config]--is_bridge_mode ---ret.ival=0  
+[alert] <129>1 2026-01-01T07:00:48.723383-05:00 AONT syslog 4903 - - [wlan_config]--is_bridge_mode ---ret.ival=0  
+[err] <131>1 2026-01-01T07:00:49.255203-05:00 AONT lan_status_web_app.cgi 4989 - - RBAC:USER TYPE : 0 cgi lan_status_web_app.cgi?wlan   
+[err] <131>1 2026-01-01T07:00:49.257895-05:00 AONT lan_status_web_app.cgi 4989 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:51.599443-05:00 AONT device_status_web_app.cgi 5050 - - RBAC:USER TYPE : 0 cgi device_status_web_app.cgi?getroot   
+[err] <131>1 2026-01-01T07:00:51.602342-05:00 AONT device_status_web_app.cgi 5050 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:51.653278-05:00 AONT wan_config_glb_status_web_app.cgi 5051 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:51.656369-05:00 AONT wan_config_glb_status_web_app.cgi 5051 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:51.682211-05:00 AONT parental_ctrl_status_web_app.cgi 5041 - - RBAC:USER TYPE : 0 cgi parental_ctrl_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:51.682211-05:00 AONT parental_ctrl_status_web_app.cgi 5041 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:51.793382-05:00 AONT sntp_status_web_app.cgi 5054 - - RBAC:USER TYPE : 0 cgi sntp_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:51.796348-05:00 AONT sntp_status_web_app.cgi 5054 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:51.818441-05:00 AONT device_home_network_status_web_app.cgi 5045 - - RBAC:USER TYPE : 0 cgi device_home_network_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:51.822439-05:00 AONT device_home_network_status_web_app.cgi 5045 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:51.842966-05:00 AONT device_home_nw_client_status_web_app.cgi 5046 - - RBAC:USER TYPE : 0 cgi device_home_nw_client_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:51.847273-05:00 AONT wan_config_glb_status_web_app.cgi 5090 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:51.850824-05:00 AONT wan_config_glb_status_web_app.cgi 5090 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:51.852363-05:00 AONT device_home_nw_client_status_web_app.cgi 5046 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:51.878957-05:00 AONT wlan_config_status_web_app.cgi 5087 - - RBAC:USER TYPE : 0 cgi wlan_config_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:51.881991-05:00 AONT wlan_config_status_web_app.cgi 5087 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:51.925912-05:00 AONT wlan_config_status_web_app.cgi 5079 - - RBAC:USER TYPE : 0 cgi wlan_config_status_web_app.cgi?v=11ac   
+[err] <131>1 2026-01-01T07:00:51.928440-05:00 AONT wlan_config_status_web_app.cgi 5079 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:54.642566-05:00 AONT wlan_config_status_web_app.cgi 5087 - - [cgi-webapp]: Network Optmize Allow_TDWR_CAC Failed to get from DM  
+[alert] <129>1 2026-01-01T07:00:55.636444-05:00 AONT syslog 5079 - - [wlan_config]--is_bridge_mode ---ret.ival=0  
+[alert] <129>1 2026-01-01T07:00:55.653362-05:00 AONT syslog 5087 - - [wlan_config]--is_bridge_mode ---ret.ival=0  
+[err] <131>1 2026-01-01T07:00:56.872144-05:00 AONT lan_status_web_app.cgi 5401 - - RBAC:USER TYPE : 0 cgi lan_status_web_app.cgi?wlan   
+[err] <131>1 2026-01-01T07:00:56.875043-05:00 AONT lan_status_web_app.cgi 5401 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:57.888211-05:00 AONT wan_config_glb_status_web_app.cgi 5436 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:57.891232-05:00 AONT wan_config_glb_status_web_app.cgi 5436 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:57.923684-05:00 AONT nat_glb_status_web_app.cgi 5440 - - RBAC:USER TYPE : 0 cgi nat_glb_status_web_app.cgi?v=vhost   
+[err] <131>1 2026-01-01T07:00:57.926676-05:00 AONT nat_glb_status_web_app.cgi 5440 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:58.919992-05:00 AONT password_status_web_app.cgi 5512 - - RBAC:USER TYPE : 0 cgi password_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:00:58.923186-05:00 AONT password_status_web_app.cgi 5512 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:00:58.950660-05:00 AONT password_status_web_app.cgi 5512 - - AccountNumer:1  
+[err] <131>1 2026-01-01T07:00:58.951291-05:00 AONT password_status_web_app.cgi 5512 - - AccountNumer:2  
+[err] <131>1 2026-01-01T07:00:58.951847-05:00 AONT password_status_web_app.cgi 5512 - - AccountNumer:3  
+[err] <131>1 2026-01-01T07:00:58.953068-05:00 AONT password_status_web_app.cgi 5512 - - AccountNumer:1  
+[err] <131>1 2026-01-01T07:00:58.953068-05:00 AONT password_status_web_app.cgi 5512 - - AccountNumer:2  
+[err] <131>1 2026-01-01T07:00:58.953068-05:00 AONT password_status_web_app.cgi 5512 - - AccountNumer:3  
+[err] <131>1 2026-01-01T07:01:00.305266-05:00 AONT diag_status_web_app.cgi 5549 - - RBAC:USER TYPE : 0 cgi diag_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:01:00.307956-05:00 AONT diag_status_web_app.cgi 5549 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:01:03.660913-05:00 AONT log_status_web_app.cgi 5637 - - RBAC:USER TYPE : 0 cgi log_status_web_app.cgi?info   
+[err] <131>1 2026-01-01T07:01:03.664421-05:00 AONT log_status_web_app.cgi 5637 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:01:04.017618-05:00 AONT log_status_web_app.cgi 5676 - - RBAC:USER TYPE : 0 cgi log_status_web_app.cgi?vlog_glb   
+[err] <131>1 2026-01-01T07:01:04.020928-05:00 AONT log_status_web_app.cgi 5676 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:01:22.597723-05:00 AONT device_home_nw_client_status_web_app.cgi 5830 - - RBAC:USER TYPE : 0 cgi device_home_nw_client_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:01:22.601629-05:00 AONT device_home_nw_client_status_web_app.cgi 5830 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:01:22.626074-05:00 AONT radio_receiver_status_web_app.cgi 5834 - - RBAC:USER TYPE : 0 cgi radio_receiver_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:01:22.628788-05:00 AONT radio_receiver_status_web_app.cgi 5834 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:01:22.635701-05:00 AONT radio_receiver_status_web_app.cgi 5834 - - RBAC: ERROR: Authentication failed for user!!!  
+[err] <131>1 2026-01-01T07:01:23.559339-05:00 AONT overview_status_web_app.cgi 5900 - - RBAC:USER TYPE : 0 cgi overview_status_web_app.cgi?nocache   
+[err] <131>1 2026-01-01T07:01:23.565746-05:00 AONT overview_status_web_app.cgi 5900 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:01:23.585793-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: Starting overview_status_web_app.cgi >>>  
+[err] <131>1 2026-01-01T07:01:23.585793-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: ntwtopo_cfg >>>  
+[err] <131>1 2026-01-01T07:01:23.619967-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: device_info >>>  
+[err] <131>1 2026-01-01T07:01:23.648230-05:00 AONT pon_status_web_app.cgi 5910 - - RBAC:USER TYPE : 0 cgi pon_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:01:23.650890-05:00 AONT pon_status_web_app.cgi 5910 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:01:25.231486-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: lan_ether  >>>  
+[err] <131>1 2026-01-01T07:01:25.249628-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]:  network_map  >>>  
+[err] <131>1 2026-01-01T07:01:25.259526-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]:  pon_status  >>>  
+[err] <131>1 2026-01-01T07:01:25.266073-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: get_wlan_name >>> !!!  
+[err] <131>1 2026-01-01T07:01:25.312843-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: device_detail  >>>  
+[err] <131>1 2026-01-01T07:01:25.313496-05:00 AONT overview_status_web_app.cgi 5900 - - >>>> [cgi-webapp] Enters - get_device_details() >>>  
+[err] <131>1 2026-01-01T07:01:25.558244-05:00 AONT overview_status_web_app.cgi 5900 - - >>>> [cgi-webapp] read_output_client_file()   
+[err] <131>1 2026-01-01T07:01:25.558244-05:00 AONT overview_status_web_app.cgi 5900 - - >>>> [cgi-webapp] Entered in to read_output_file function <<<<  
+[err] <131>1 2026-01-01T07:01:25.558244-05:00 AONT overview_status_web_app.cgi 5900 - - >>>> [cgi-webapp]: File exists in output folder as expected <<<<  
+[err] <131>1 2026-01-01T07:01:25.558244-05:00 AONT overview_status_web_app.cgi 5900 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:01:25.558244-05:00 AONT overview_status_web_app.cgi 5900 - - >>>> [cgi-webapp] read_output_client_file() !!!   
+[err] <131>1 2026-01-01T07:01:25.558244-05:00 AONT overview_status_web_app.cgi 5900 - - >>>> [cgi-webapp] Exit - get_device_details() !!!  
+[err] <131>1 2026-01-01T07:01:25.558244-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: wlan_status_glb >>>  
+[err] <131>1 2026-01-01T07:01:26.022474-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: lan_ifip  >>>  
+[err] <131>1 2026-01-01T07:01:26.024676-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: delegated_prefix  >>>  
+[err] <131>1 2026-01-01T07:01:26.087821-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: sntp_status  >>>  
+[err] <131>1 2026-01-01T07:01:26.095950-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: wan_status: SSID & lan_ether info  >>>  
+[err] <131>1 2026-01-01T07:01:26.317887-05:00 AONT overview_status_web_app.cgi 5900 - - Failed to get MLOEnabled from Datamodel  
+[err] <131>1 2026-01-01T07:01:26.318510-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: wireless2_info  >>>  
+[err] <131>1 2026-01-01T07:01:26.621873-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: wireless5_info  >>>  
+[err] <131>1 2026-01-01T07:01:26.880775-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: mesh_info  >>>  
+[err] <131>1 2026-01-01T07:01:26.966961-05:00 AONT overview_status_web_app.cgi 5900 - - [cgi-webapp]: Successfully Exit of overview_status_web_app.cgi !!!  
+[err] <131>1 2026-01-01T07:01:28.684862-05:00 AONT pon_status_web_app.cgi 6004 - - RBAC:USER TYPE : 0 cgi pon_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:01:28.688549-05:00 AONT pon_status_web_app.cgi 6004 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:01:31.907550-05:00 AONT wan_config_glb_status_web_app.cgi 6084 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:01:31.910245-05:00 AONT wan_config_glb_status_web_app.cgi 6084 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:04:58.268993-05:00 AONT main_web_app.cgi 7155 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:04:58.268993-05:00 AONT main_web_app.cgi 7155 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:04:58.268993-05:00 AONT syslog 7155 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:04:58.518471-05:00 AONT capabilities_status_web_app.cgi 7188 - - INFO: User type = 0   
+[err] <131>1 2026-01-01T07:04:58.522325-05:00 AONT dashboard_status_web_app.cgi 7186 - - RBAC:USER TYPE : 0 cgi dashboard_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:04:58.522325-05:00 AONT capabilities_status_web_app.cgi 7188 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:04:58.522325-05:00 AONT capabilities_status_web_app.cgi 7188 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:04:58.525754-05:00 AONT dashboard_status_web_app.cgi 7186 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:04:58.663788-05:00 AONT capabilities_status_web_app.cgi 7188 - - Successfully modified the json content   
+[err] <131>1 2026-01-01T07:04:58.666181-05:00 AONT capabilities_status_web_app.cgi 7188 - - INFO: File path = /tmp/Temp.json   
+[err] <131>1 2026-01-01T07:04:58.820241-05:00 AONT main_web_app.cgi 7228 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:04:58.820241-05:00 AONT main_web_app.cgi 7228 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:04:58.820241-05:00 AONT syslog 7228 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:04:59.878495-05:00 AONT wan_config_glb_status_web_app.cgi 7315 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:04:59.886457-05:00 AONT wan_config_glb_status_web_app.cgi 7315 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:04:59.897446-05:00 AONT container_management_status_web_app.cgi 7313 - - RBAC:USER TYPE : 0 cgi container_management_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:04:59.901227-05:00 AONT container_management_status_web_app.cgi 7313 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:04:59.930045-05:00 AONT container_management_status_web_app.cgi 7313 - - RBAC: ERROR: Authentication failed for user!!!  
+[err] <131>1 2026-01-01T07:04:59.952538-05:00 AONT web_customization_web_app.cgi 7320 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:04:59.952538-05:00 AONT web_customization_web_app.cgi 7320 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:04:59.952538-05:00 AONT web_customization_web_app.cgi 7320 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:04:59.952538-05:00 AONT speed_test_tr143_status_web_app.cgi 7317 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T07:04:59.957432-05:00 AONT speed_test_tr143_status_web_app.cgi 7317 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:04:59.973015-05:00 AONT web_customization_web_app.cgi 7320 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:04:59.973015-05:00 AONT web_customization_web_app.cgi 7320 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:04:59.982415-05:00 AONT web_customization_web_app.cgi 7320 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:04:59.985601-05:00 AONT web_customization_web_app.cgi 7320 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:05:00.323756-05:00 AONT speed_test_tr143_status_web_app.cgi 7448 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T07:05:00.326442-05:00 AONT speed_test_tr143_status_web_app.cgi 7448 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:00.623594-05:00 AONT speed_test_tr143_status_web_app.cgi 7485 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T07:05:00.626434-05:00 AONT speed_test_tr143_status_web_app.cgi 7485 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:03.316118-05:00 AONT statistics_status_web_app.cgi 7544 - - RBAC:USER TYPE : 0 cgi statistics_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:05:03.319412-05:00 AONT statistics_status_web_app.cgi 7544 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:03.319412-05:00 AONT show_wan_status_web_app.cgi 7549 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T07:05:03.323306-05:00 AONT show_wan_status_web_app.cgi 7549 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:03.342497-05:00 AONT show_wan_status_web_app.cgi 7548 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv6   
+[err] <131>1 2026-01-01T07:05:03.342497-05:00 AONT show_wan_status_web_app.cgi 7548 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:03.358937-05:00 AONT wan_config_glb_status_web_app.cgi 7546 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:05:03.362801-05:00 AONT wan_config_glb_status_web_app.cgi 7546 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:07.506486-05:00 AONT wan_config_glb_status_web_app.cgi 7678 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:05:07.510221-05:00 AONT wan_config_glb_status_web_app.cgi 7678 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:11.465320-05:00 AONT wan_config_glb_status_web_app.cgi 7770 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:05:11.469967-05:00 AONT wan_config_glb_status_web_app.cgi 7770 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:11.472360-05:00 AONT show_wan_status_web_app.cgi 7766 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T07:05:11.475036-05:00 AONT show_wan_status_web_app.cgi 7766 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:11.483132-05:00 AONT show_wan_status_web_app.cgi 7772 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv6   
+[err] <131>1 2026-01-01T07:05:11.486946-05:00 AONT show_wan_status_web_app.cgi 7772 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:11.498407-05:00 AONT statistics_status_web_app.cgi 7774 - - RBAC:USER TYPE : 0 cgi statistics_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:05:11.501811-05:00 AONT statistics_status_web_app.cgi 7774 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:13.018740-05:00 AONT pon_status_web_app.cgi 7900 - - RBAC:USER TYPE : 0 cgi pon_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:05:13.022701-05:00 AONT pon_status_web_app.cgi 7900 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:13.033989-05:00 AONT device_status_web_app.cgi 7902 - - RBAC:USER TYPE : 0 cgi device_status_web_app.cgi?getroot   
+[err] <131>1 2026-01-01T07:05:13.037585-05:00 AONT device_status_web_app.cgi 7902 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:18.189228-05:00 AONT pon_status_web_app.cgi 7977 - - RBAC:USER TYPE : 0 cgi pon_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:05:18.191938-05:00 AONT pon_status_web_app.cgi 7977 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:22.870727-05:00 AONT pon_status_web_app.cgi 8051 - - RBAC:USER TYPE : 0 cgi pon_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:05:22.874259-05:00 AONT pon_status_web_app.cgi 8051 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:29.064469-05:00 AONT wan_config_glb_status_web_app.cgi 8148 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:05:29.067837-05:00 AONT wan_config_glb_status_web_app.cgi 8148 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:31.342490-05:00 AONT show_wan_status_web_app.cgi 8195 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T07:05:31.342490-05:00 AONT show_wan_status_web_app.cgi 8199 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv6   
+[err] <131>1 2026-01-01T07:05:31.342490-05:00 AONT show_wan_status_web_app.cgi 8195 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:31.342490-05:00 AONT show_wan_status_web_app.cgi 8199 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:31.401863-05:00 AONT wan_config_glb_status_web_app.cgi 8196 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:05:31.405316-05:00 AONT wan_config_glb_status_web_app.cgi 8196 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:05:31.405316-05:00 AONT statistics_status_web_app.cgi 8201 - - RBAC:USER TYPE : 0 cgi statistics_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:05:31.408344-05:00 AONT statistics_status_web_app.cgi 8201 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:06:08.726294-05:00 AONT show_wan_status_web_app.cgi 8604 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T07:06:08.729490-05:00 AONT show_wan_status_web_app.cgi 8604 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:06:08.746909-05:00 AONT show_wan_status_web_app.cgi 8607 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv6   
+[err] <131>1 2026-01-01T07:06:08.751852-05:00 AONT show_wan_status_web_app.cgi 8607 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:06:08.785141-05:00 AONT statistics_status_web_app.cgi 8608 - - RBAC:USER TYPE : 0 cgi statistics_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:06:08.790725-05:00 AONT statistics_status_web_app.cgi 8608 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:06:08.796530-05:00 AONT wan_config_glb_status_web_app.cgi 8603 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:06:08.807227-05:00 AONT wan_config_glb_status_web_app.cgi 8603 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:12:05.343407-05:00 AONT login_web_app.cgi 10351 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T07:12:05.346485-05:00 AONT login_web_app.cgi 10351 - -  login_web_app.cgi method is GET  
+[err] <131>1 2026-01-01T07:12:05.757430-05:00 AONT web_customization_web_app.cgi 10393 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:12:05.758305-05:00 AONT web_customization_web_app.cgi 10393 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:12:05.759174-05:00 AONT web_customization_web_app.cgi 10393 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:12:05.764642-05:00 AONT web_customization_web_app.cgi 10393 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:12:05.766512-05:00 AONT web_customization_web_app.cgi 10393 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:12:05.771881-05:00 AONT web_customization_web_app.cgi 10393 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:12:05.773105-05:00 AONT web_customization_web_app.cgi 10393 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:12:07.414214-05:00 AONT main_web_app.cgi 10448 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:12:07.415007-05:00 AONT main_web_app.cgi 10448 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:12:07.415784-05:00 AONT syslog 10448 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:12:07.447022-05:00 AONT login_web_app.cgi 10452 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T07:12:07.455562-05:00 AONT login_web_app.cgi 10452 - -  login_web_app.cgi method is GET  
+[err] <131>1 2026-01-01T07:12:07.535392-05:00 AONT web_customization_web_app.cgi 10480 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:12:07.536715-05:00 AONT web_customization_web_app.cgi 10480 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:12:07.538091-05:00 AONT web_customization_web_app.cgi 10480 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:12:07.544193-05:00 AONT web_customization_web_app.cgi 10480 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:12:07.551923-05:00 AONT web_customization_web_app.cgi 10480 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:12:07.558857-05:00 AONT web_customization_web_app.cgi 10480 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:12:07.561979-05:00 AONT web_customization_web_app.cgi 10480 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:12:07.713058-05:00 AONT main_web_app.cgi 10549 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:12:07.713675-05:00 AONT main_web_app.cgi 10549 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:12:07.714269-05:00 AONT syslog 10549 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:12:08.018680-05:00 AONT main_web_app.cgi 10594 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:12:08.019284-05:00 AONT main_web_app.cgi 10594 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:12:08.019885-05:00 AONT syslog 10594 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:12:08.309979-05:00 AONT init_precache_web_app.cgi 10627 - - Parent CGImain process completed its job  
+[err] <131>1 2026-01-01T07:12:08.311538-05:00 AONT init_precache_web_app.cgi 10659 - - ---> service card PID starts -->  
+[err] <131>1 2026-01-01T07:12:08.311538-05:00 AONT init_precache_web_app.cgi 10659 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T07:12:08.311538-05:00 AONT init_precache_web_app.cgi 10659 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:12:08.511613-05:00 AONT init_precache_web_app.cgi 10659 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:12:08.512744-05:00 AONT init_precache_web_app.cgi 10659 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:12:08.519817-05:00 AONT init_precache_web_app.cgi 10658 - - Parent process completed its job  pid : 10659   
+[err] <131>1 2026-01-01T07:12:08.520597-05:00 AONT init_precache_web_app.cgi 10660 - - ---> Wi-Fi card PID starts --->  
+[err] <131>1 2026-01-01T07:12:08.520597-05:00 AONT init_precache_web_app.cgi 10660 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T07:12:08.520597-05:00 AONT init_precache_web_app.cgi 10660 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:12:08.520597-05:00 AONT init_precache_web_app.cgi 10660 - - Failed to get MLOEnabled from Datamodel  
+[err] <131>1 2026-01-01T07:12:09.067482-05:00 AONT init_precache_web_app.cgi 10660 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:12:09.068249-05:00 AONT init_precache_web_app.cgi 10660 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:12:09.075153-05:00 AONT init_precache_web_app.cgi 10658 - - Parent process completed its job  pid : 10660   
+[err] <131>1 2026-01-01T07:12:09.075921-05:00 AONT init_precache_web_app.cgi 10665 - - ---> LAN card PID starts --->  
+[err] <131>1 2026-01-01T07:12:09.075921-05:00 AONT init_precache_web_app.cgi 10665 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T07:12:09.075921-05:00 AONT init_precache_web_app.cgi 10665 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:12:09.606016-05:00 AONT init_precache_web_app.cgi 10665 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:12:09.606771-05:00 AONT init_precache_web_app.cgi 10665 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:12:09.613822-05:00 AONT init_precache_web_app.cgi 10658 - - Parent process completed its job  pid : 10665   
+[err] <131>1 2026-01-01T07:12:09.614615-05:00 AONT init_precache_web_app.cgi 10668 - - ---> topo card PID starts---->  
+[err] <131>1 2026-01-01T07:12:09.614615-05:00 AONT init_precache_web_app.cgi 10668 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T07:12:09.614615-05:00 AONT init_precache_web_app.cgi 10668 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:12:10.874349-05:00 AONT init_precache_web_app.cgi 10668 - - >>>> [cgi-webapp] Enters - get_device_details() >>>  
+[err] <131>1 2026-01-01T07:12:11.452168-05:00 AONT init_precache_web_app.cgi 10668 - - >>>> [cgi-webapp] read_output_client_file() !!!   
+[err] <131>1 2026-01-01T07:12:11.452896-05:00 AONT init_precache_web_app.cgi 10668 - - >>>> [cgi-webapp] Exit - get_device_details() !!!  
+[err] <131>1 2026-01-01T07:12:11.545594-05:00 AONT init_precache_web_app.cgi 10668 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:12:11.546292-05:00 AONT init_precache_web_app.cgi 10668 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:12:11.610117-05:00 AONT init_precache_web_app.cgi 10658 - - Parent process completed its job  pid : 10668   
+[err] <131>1 2026-01-01T07:12:11.610892-05:00 AONT init_precache_web_app.cgi 10684 - - ---> connected Device card PID starts --->  
+[err] <131>1 2026-01-01T07:12:11.610892-05:00 AONT init_precache_web_app.cgi 10684 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T07:12:11.610892-05:00 AONT init_precache_web_app.cgi 10684 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:12:11.732005-05:00 AONT init_precache_web_app.cgi 10684 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:12:11.734900-05:00 AONT init_precache_web_app.cgi 10684 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:12:11.742502-05:00 AONT init_precache_web_app.cgi 10658 - - Parent process completed its job  pid : 10684   
+[err] <131>1 2026-01-01T07:12:59.419615-05:00 AONT login_web_app.cgi 10842 - - Nokia SE_passwd_set_block_plcy has set!  
+[alert] <129>1 2026-01-01T07:12:59.422623-05:00 AONT syslog 10842 - - fscanf no file !  
+[err] <131>1 2026-01-01T07:12:59.697216-05:00 AONT main_web_app.cgi 10876 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:12:59.697832-05:00 AONT main_web_app.cgi 10876 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:12:59.698429-05:00 AONT syslog 10876 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:12:59.976624-05:00 AONT login_web_app.cgi 10909 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T07:13:00.004283-05:00 AONT login_web_app.cgi 10909 - - Nokia test login begin normalfailtimes =0 , superfailtimes=0 invalidaccountfailtimes=1  
+[err] <131>1 2026-01-01T07:13:00.006024-05:00 AONT login_web_app.cgi 10909 - - Nokia login Normal user!  
+[err] <131>1 2026-01-01T07:13:00.124123-05:00 AONT login_web_app.cgi 10909 - - Nokia login pwdcheckret =0,pcntFailTimes =0,pwaitTime =0!  
+[err] <131>1 2026-01-01T07:13:00.148919-05:00 AONT login_web_app.cgi 10909 - - Numbers in the string:   
+[err] <131>1 2026-01-01T07:13:00.148919-05:00 AONT login_web_app.cgi 10909 - - 1  
+[err] <131>1 2026-01-01T07:13:00.149950-05:00 AONT login_web_app.cgi 10909 - - Numbers in the string:   
+[err] <131>1 2026-01-01T07:13:00.149950-05:00 AONT login_web_app.cgi 10909 - - 1  
+[err] <131>1 2026-01-01T07:13:00.150752-05:00 AONT login_web_app.cgi 10909 - - 2  
+[err] <131>1 2026-01-01T07:13:00.151253-05:00 AONT login_web_app.cgi 10909 - - 3  
+[err] <131>1 2026-01-01T07:13:00.401276-05:00 AONT capabilities_status_web_app.cgi 10952 - - INFO: User type = 0   
+[err] <131>1 2026-01-01T07:13:00.403708-05:00 AONT capabilities_status_web_app.cgi 10952 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:13:00.405710-05:00 AONT capabilities_status_web_app.cgi 10952 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:00.458753-05:00 AONT capabilities_status_web_app.cgi 10952 - - Successfully modified the json content   
+[err] <131>1 2026-01-01T07:13:00.460541-05:00 AONT capabilities_status_web_app.cgi 10952 - - INFO: File path = /tmp/Temp.json   
+[err] <131>1 2026-01-01T07:13:02.105837-05:00 AONT device_home_nw_client_status_web_app.cgi 11019 - - RBAC:USER TYPE : 0 cgi device_home_nw_client_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:13:02.109019-05:00 AONT device_home_nw_client_status_web_app.cgi 11019 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:02.207688-05:00 AONT speed_test_tr143_status_web_app.cgi 11022 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T07:13:02.210532-05:00 AONT speed_test_tr143_status_web_app.cgi 11022 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:02.493477-05:00 AONT web_customization_web_app.cgi 11030 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:13:02.498209-05:00 AONT web_customization_web_app.cgi 11030 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:13:02.501045-05:00 AONT web_customization_web_app.cgi 11030 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:13:02.526386-05:00 AONT web_customization_web_app.cgi 11030 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:13:02.533181-05:00 AONT web_customization_web_app.cgi 11030 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:02.539248-05:00 AONT dashboard_status_web_app.cgi 11035 - - RBAC:USER TYPE : 0 cgi dashboard_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:13:02.542669-05:00 AONT dashboard_status_web_app.cgi 11035 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:02.559657-05:00 AONT radio_receiver_status_web_app.cgi 11032 - - RBAC:USER TYPE : 0 cgi radio_receiver_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:13:02.560640-05:00 AONT web_customization_web_app.cgi 11030 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:13:02.562157-05:00 AONT radio_receiver_status_web_app.cgi 11032 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:02.570248-05:00 AONT radio_receiver_status_web_app.cgi 11032 - - RBAC: ERROR: Authentication failed for user!!!  
+[err] <131>1 2026-01-01T07:13:02.573139-05:00 AONT web_customization_web_app.cgi 11030 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:13:02.584870-05:00 AONT container_management_status_web_app.cgi 11033 - - RBAC:USER TYPE : 0 cgi container_management_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:13:02.597055-05:00 AONT container_management_status_web_app.cgi 11033 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:02.611556-05:00 AONT container_management_status_web_app.cgi 11033 - - RBAC: ERROR: Authentication failed for user!!!  
+[err] <131>1 2026-01-01T07:13:02.817975-05:00 AONT speed_test_tr143_status_web_app.cgi 11231 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T07:13:02.820809-05:00 AONT speed_test_tr143_status_web_app.cgi 11231 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:06.016015-05:00 AONT overview_status_web_app.cgi 11285 - - RBAC:USER TYPE : 0 cgi overview_status_web_app.cgi?cache   
+[err] <131>1 2026-01-01T07:13:06.018693-05:00 AONT overview_status_web_app.cgi 11285 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:06.034251-05:00 AONT overview_status_web_app.cgi 11285 - - [cgi-webapp]: Starting overview_status_web_app.cgi >>>  
+[err] <131>1 2026-01-01T07:13:07.300609-05:00 AONT pon_status_web_app.cgi 11320 - - RBAC:USER TYPE : 0 cgi pon_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:13:07.304299-05:00 AONT pon_status_web_app.cgi 11320 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:19.317899-05:00 AONT wan_config_glb_status_web_app.cgi 11418 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:13:19.320589-05:00 AONT wan_config_glb_status_web_app.cgi 11418 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:21.478977-05:00 AONT wan_config_glb_status_web_app.cgi 11494 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:13:21.485825-05:00 AONT wan_config_glb_status_web_app.cgi 11494 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:21.499185-05:00 AONT show_wan_status_web_app.cgi 11496 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T07:13:21.504405-05:00 AONT show_wan_status_web_app.cgi 11496 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:13:21.542294-05:00 AONT show_wan_status_web_app.cgi 11491 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv6   
+[err] <131>1 2026-01-01T07:13:21.549591-05:00 AONT show_wan_status_web_app.cgi 11491 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[crit] <130>1 2026-01-01T07:13:54.017468-05:00 AONT rgwd 1690 - - restarting ndk_udhcpd due to config changes, flag=1  
+[crit] <130>1 2026-01-01T07:13:56.068758-05:00 AONT rgwd 1690 - - restarting ndk_udhcpd due to config changes, flag=0  
+[err] <131>1 2026-01-01T07:14:51.022567-05:00 AONT cfgmgr 1882 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T07:14:51.117124-05:00 AONT cfgmgr 1882 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T07:15:02.980968-05:00 AONT main_web_app.cgi 4867 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:15:02.984468-05:00 AONT main_web_app.cgi 4867 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:15:02.984468-05:00 AONT syslog 4867 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:15:03.294103-05:00 AONT web_customization_web_app.cgi 4916 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:03.294103-05:00 AONT web_customization_web_app.cgi 4916 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:03.301948-05:00 AONT web_customization_web_app.cgi 4916 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:03.325919-05:00 AONT web_customization_web_app.cgi 4916 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:15:03.325919-05:00 AONT web_customization_web_app.cgi 4916 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:03.325919-05:00 AONT web_customization_web_app.cgi 4916 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:15:03.325919-05:00 AONT web_customization_web_app.cgi 4916 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:15:04.541384-05:00 AONT web_customization_web_app.cgi 5043 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:04.541384-05:00 AONT web_customization_web_app.cgi 5043 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:04.541384-05:00 AONT web_customization_web_app.cgi 5043 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:04.576549-05:00 AONT web_customization_web_app.cgi 5043 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:15:04.609462-05:00 AONT web_customization_web_app.cgi 5043 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:04.635718-05:00 AONT web_customization_web_app.cgi 5043 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:15:04.644077-05:00 AONT web_customization_web_app.cgi 5043 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:15:05.043355-05:00 AONT main_web_app.cgi 5041 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:15:05.044602-05:00 AONT main_web_app.cgi 5041 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:15:05.045461-05:00 AONT syslog 5041 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:15:05.647850-05:00 AONT web_customization_web_app.cgi 5206 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:05.647850-05:00 AONT web_customization_web_app.cgi 5206 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:05.647850-05:00 AONT web_customization_web_app.cgi 5206 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:05.649451-05:00 AONT web_customization_web_app.cgi 5206 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:15:05.650895-05:00 AONT web_customization_web_app.cgi 5206 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:05.669935-05:00 AONT web_customization_web_app.cgi 5206 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:15:05.673041-05:00 AONT web_customization_web_app.cgi 5206 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:15:06.236881-05:00 AONT main_web_app.cgi 5212 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:15:06.236881-05:00 AONT main_web_app.cgi 5212 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:15:06.236881-05:00 AONT syslog 5212 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:15:06.814060-05:00 AONT web_customization_web_app.cgi 5342 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:06.815386-05:00 AONT web_customization_web_app.cgi 5342 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:06.816540-05:00 AONT web_customization_web_app.cgi 5342 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:06.819075-05:00 AONT web_customization_web_app.cgi 5342 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:15:06.821300-05:00 AONT web_customization_web_app.cgi 5342 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:06.828149-05:00 AONT web_customization_web_app.cgi 5342 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:15:06.831077-05:00 AONT web_customization_web_app.cgi 5342 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:15:07.010191-05:00 AONT main_web_app.cgi 5390 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:15:07.010995-05:00 AONT main_web_app.cgi 5390 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:15:07.011838-05:00 AONT syslog 5390 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:15:07.388163-05:00 AONT main_web_app.cgi 5497 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:15:07.388779-05:00 AONT main_web_app.cgi 5497 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:15:07.389376-05:00 AONT syslog 5497 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:15:08.012365-05:00 AONT main_web_app.cgi 5572 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:15:08.013160-05:00 AONT main_web_app.cgi 5572 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:15:08.013917-05:00 AONT syslog 5572 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:15:15.207456-05:00 AONT login_web_app.cgi 5775 - - Nokia file /tmp/loginConfig do not exist!  
+[err] <131>1 2026-01-01T07:15:15.349512-05:00 AONT login_web_app.cgi 5775 - - Nokia maxCntAuthTries = 4;startTimer=60;timerMode=0  
+[err] <131>1 2026-01-01T07:15:15.350160-05:00 AONT login_web_app.cgi 5775 - - Nokia sourceeip =192.168.1.4  
+[err] <131>1 2026-01-01T07:15:15.525848-05:00 AONT login_web_app.cgi 5775 - - Nokia SE_passwd_set_block_plcy 1 success  
+[err] <131>1 2026-01-01T07:15:15.699963-05:00 AONT login_web_app.cgi 5775 - - Nokia SE_passwd_set_block_plcy 2 success  
+[err] <131>1 2026-01-01T07:15:15.887467-05:00 AONT login_web_app.cgi 5775 - - Nokia SE_passwd_set_block_plcy 3 success  
+[err] <131>1 2026-01-01T07:15:15.890690-05:00 AONT login_web_app.cgi 5775 - -  login_web_app.cgi method is GET  
+[err] <131>1 2026-01-01T07:15:16.895903-05:00 AONT web_customization_web_app.cgi 5875 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:16.905414-05:00 AONT web_customization_web_app.cgi 5875 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:16.905414-05:00 AONT web_customization_web_app.cgi 5875 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:16.905414-05:00 AONT web_customization_web_app.cgi 5875 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:15:16.905414-05:00 AONT web_customization_web_app.cgi 5875 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:16.913403-05:00 AONT web_customization_web_app.cgi 5875 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:15:16.915327-05:00 AONT web_customization_web_app.cgi 5875 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:15:17.913992-05:00 AONT login_web_app.cgi 5937 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T07:15:17.922284-05:00 AONT login_web_app.cgi 5937 - -  login_web_app.cgi method is GET  
+[err] <131>1 2026-01-01T07:15:17.971283-05:00 AONT web_customization_web_app.cgi 5940 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:17.971283-05:00 AONT web_customization_web_app.cgi 5940 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:17.971283-05:00 AONT web_customization_web_app.cgi 5940 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:17.973608-05:00 AONT web_customization_web_app.cgi 5940 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:15:17.975205-05:00 AONT web_customization_web_app.cgi 5940 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:17.981519-05:00 AONT web_customization_web_app.cgi 5940 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:15:17.985800-05:00 AONT web_customization_web_app.cgi 5940 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:15:18.025720-05:00 AONT web_customization_web_app.cgi 5957 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:18.025720-05:00 AONT web_customization_web_app.cgi 5957 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:18.025720-05:00 AONT web_customization_web_app.cgi 5957 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:18.025720-05:00 AONT web_customization_web_app.cgi 5957 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:15:18.025720-05:00 AONT web_customization_web_app.cgi 5957 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:18.031073-05:00 AONT web_customization_web_app.cgi 5957 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:15:18.034031-05:00 AONT web_customization_web_app.cgi 5957 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:15:18.055193-05:00 AONT main_web_app.cgi 5946 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:15:18.055193-05:00 AONT main_web_app.cgi 5946 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:15:18.055193-05:00 AONT syslog 5946 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:15:18.364770-05:00 AONT main_web_app.cgi 6075 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:15:18.365526-05:00 AONT main_web_app.cgi 6075 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:15:18.366161-05:00 AONT syslog 6075 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:15:18.607568-05:00 AONT main_web_app.cgi 6108 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:15:18.607568-05:00 AONT main_web_app.cgi 6108 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:15:18.607568-05:00 AONT syslog 6108 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:15:18.921903-05:00 AONT init_precache_web_app.cgi 6141 - - Parent CGImain process completed its job  
+[err] <131>1 2026-01-01T07:15:18.930009-05:00 AONT init_precache_web_app.cgi 6173 - - ---> service card PID starts -->  
+[err] <131>1 2026-01-01T07:15:18.930719-05:00 AONT init_precache_web_app.cgi 6173 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T07:15:18.931399-05:00 AONT init_precache_web_app.cgi 6173 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:15:19.136467-05:00 AONT init_precache_web_app.cgi 6173 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:15:19.136467-05:00 AONT init_precache_web_app.cgi 6173 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:15:19.143278-05:00 AONT init_precache_web_app.cgi 6172 - - Parent process completed its job  pid : 6173   
+[err] <131>1 2026-01-01T07:15:19.144087-05:00 AONT init_precache_web_app.cgi 6174 - - ---> Wi-Fi card PID starts --->  
+[err] <131>1 2026-01-01T07:15:19.144087-05:00 AONT init_precache_web_app.cgi 6174 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T07:15:19.144087-05:00 AONT init_precache_web_app.cgi 6174 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:15:19.145614-05:00 AONT init_precache_web_app.cgi 6174 - - Failed to get MLOEnabled from Datamodel  
+[err] <131>1 2026-01-01T07:15:19.694611-05:00 AONT init_precache_web_app.cgi 6174 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:15:19.695353-05:00 AONT init_precache_web_app.cgi 6174 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:15:19.702198-05:00 AONT init_precache_web_app.cgi 6172 - - Parent process completed its job  pid : 6174   
+[err] <131>1 2026-01-01T07:15:19.703378-05:00 AONT init_precache_web_app.cgi 6179 - - ---> LAN card PID starts --->  
+[err] <131>1 2026-01-01T07:15:19.703976-05:00 AONT init_precache_web_app.cgi 6179 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T07:15:19.704620-05:00 AONT init_precache_web_app.cgi 6179 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:15:20.249147-05:00 AONT init_precache_web_app.cgi 6179 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:15:20.249147-05:00 AONT init_precache_web_app.cgi 6179 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:15:20.255765-05:00 AONT init_precache_web_app.cgi 6172 - - Parent process completed its job  pid : 6179   
+[err] <131>1 2026-01-01T07:15:20.256580-05:00 AONT init_precache_web_app.cgi 6180 - - ---> topo card PID starts---->  
+[err] <131>1 2026-01-01T07:15:20.256580-05:00 AONT init_precache_web_app.cgi 6180 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T07:15:20.256580-05:00 AONT init_precache_web_app.cgi 6180 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:15:21.503385-05:00 AONT init_precache_web_app.cgi 6180 - - >>>> [cgi-webapp] Enters - get_device_details() >>>  
+[err] <131>1 2026-01-01T07:15:22.055908-05:00 AONT init_precache_web_app.cgi 6180 - - >>>> [cgi-webapp] read_output_client_file() !!!   
+[err] <131>1 2026-01-01T07:15:22.056575-05:00 AONT init_precache_web_app.cgi 6180 - - >>>> [cgi-webapp] Exit - get_device_details() !!!  
+[err] <131>1 2026-01-01T07:15:22.162884-05:00 AONT init_precache_web_app.cgi 6180 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:15:22.162884-05:00 AONT init_precache_web_app.cgi 6180 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:15:22.199939-05:00 AONT init_precache_web_app.cgi 6172 - - Parent process completed its job  pid : 6180   
+[err] <131>1 2026-01-01T07:15:22.201252-05:00 AONT init_precache_web_app.cgi 6188 - - ---> connected Device card PID starts --->  
+[err] <131>1 2026-01-01T07:15:22.201960-05:00 AONT init_precache_web_app.cgi 6188 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T07:15:22.202715-05:00 AONT init_precache_web_app.cgi 6188 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:15:22.264050-05:00 AONT init_precache_web_app.cgi 6188 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:15:22.264801-05:00 AONT init_precache_web_app.cgi 6188 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:15:22.273612-05:00 AONT init_precache_web_app.cgi 6172 - - Parent process completed its job  pid : 6188   
+[err] <131>1 2026-01-01T07:15:31.493873-05:00 AONT login_web_app.cgi 6207 - - Nokia SE_passwd_set_block_plcy has set!  
+[alert] <129>1 2026-01-01T07:15:31.496907-05:00 AONT syslog 6207 - - fscanf no file !  
+[err] <131>1 2026-01-01T07:15:31.830285-05:00 AONT main_web_app.cgi 6243 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:15:31.830285-05:00 AONT main_web_app.cgi 6243 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:15:31.830285-05:00 AONT syslog 6243 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:15:32.056358-05:00 AONT login_web_app.cgi 6276 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T07:15:32.083970-05:00 AONT login_web_app.cgi 6276 - - Nokia test login begin normalfailtimes =0 , superfailtimes=0 invalidaccountfailtimes=0  
+[err] <131>1 2026-01-01T07:15:32.085836-05:00 AONT login_web_app.cgi 6276 - - Nokia login Normal user!  
+[err] <131>1 2026-01-01T07:15:32.201300-05:00 AONT login_web_app.cgi 6276 - - Nokia login pwdcheckret =0,pcntFailTimes =0,pwaitTime =0!  
+[err] <131>1 2026-01-01T07:15:32.226410-05:00 AONT login_web_app.cgi 6276 - - Numbers in the string:   
+[err] <131>1 2026-01-01T07:15:32.226410-05:00 AONT login_web_app.cgi 6276 - - 1  
+[err] <131>1 2026-01-01T07:15:32.227492-05:00 AONT login_web_app.cgi 6276 - - Numbers in the string:   
+[err] <131>1 2026-01-01T07:15:32.227492-05:00 AONT login_web_app.cgi 6276 - - 1  
+[err] <131>1 2026-01-01T07:15:32.227492-05:00 AONT login_web_app.cgi 6276 - - 2  
+[err] <131>1 2026-01-01T07:15:32.227492-05:00 AONT login_web_app.cgi 6276 - - 3  
+[err] <131>1 2026-01-01T07:15:32.544866-05:00 AONT capabilities_status_web_app.cgi 6325 - - INFO: User type = 0   
+[err] <131>1 2026-01-01T07:15:32.546760-05:00 AONT capabilities_status_web_app.cgi 6325 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:15:32.548075-05:00 AONT capabilities_status_web_app.cgi 6325 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:32.605841-05:00 AONT capabilities_status_web_app.cgi 6325 - - Successfully modified the json content   
+[err] <131>1 2026-01-01T07:15:32.607084-05:00 AONT capabilities_status_web_app.cgi 6325 - - INFO: File path = /tmp/Temp.json   
+[err] <131>1 2026-01-01T07:15:35.455900-05:00 AONT radio_receiver_status_web_app.cgi 6440 - - RBAC:USER TYPE : 0 cgi radio_receiver_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:15:35.458984-05:00 AONT radio_receiver_status_web_app.cgi 6440 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:35.484392-05:00 AONT container_management_status_web_app.cgi 6432 - - RBAC:USER TYPE : 0 cgi container_management_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:15:35.486974-05:00 AONT device_home_nw_client_status_web_app.cgi 6450 - - RBAC:USER TYPE : 0 cgi device_home_nw_client_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:15:35.490014-05:00 AONT device_home_nw_client_status_web_app.cgi 6450 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:35.503360-05:00 AONT container_management_status_web_app.cgi 6432 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:35.511774-05:00 AONT dashboard_status_web_app.cgi 6443 - - RBAC:USER TYPE : 0 cgi dashboard_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:15:35.512600-05:00 AONT speed_test_tr143_status_web_app.cgi 6437 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T07:15:35.515394-05:00 AONT speed_test_tr143_status_web_app.cgi 6437 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:35.516928-05:00 AONT dashboard_status_web_app.cgi 6443 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:35.519018-05:00 AONT radio_receiver_status_web_app.cgi 6440 - - RBAC: ERROR: Authentication failed for user!!!  
+[err] <131>1 2026-01-01T07:15:35.519728-05:00 AONT web_customization_web_app.cgi 6441 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:35.519728-05:00 AONT web_customization_web_app.cgi 6441 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:35.519728-05:00 AONT web_customization_web_app.cgi 6441 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:15:35.540978-05:00 AONT web_customization_web_app.cgi 6441 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:15:35.544946-05:00 AONT web_customization_web_app.cgi 6441 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:35.555103-05:00 AONT web_customization_web_app.cgi 6441 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:15:35.567419-05:00 AONT container_management_status_web_app.cgi 6432 - - RBAC: ERROR: Authentication failed for user!!!  
+[err] <131>1 2026-01-01T07:15:35.576571-05:00 AONT web_customization_web_app.cgi 6441 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:15:35.963988-05:00 AONT speed_test_tr143_status_web_app.cgi 6636 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T07:15:35.967765-05:00 AONT speed_test_tr143_status_web_app.cgi 6636 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:39.096046-05:00 AONT overview_status_web_app.cgi 6671 - - RBAC:USER TYPE : 0 cgi overview_status_web_app.cgi?cache   
+[err] <131>1 2026-01-01T07:15:39.098882-05:00 AONT overview_status_web_app.cgi 6671 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:39.113961-05:00 AONT overview_status_web_app.cgi 6671 - - [cgi-webapp]: Starting overview_status_web_app.cgi >>>  
+[err] <131>1 2026-01-01T07:15:40.397125-05:00 AONT pon_status_web_app.cgi 6706 - - RBAC:USER TYPE : 0 cgi pon_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:15:40.400497-05:00 AONT pon_status_web_app.cgi 6706 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:43.669131-05:00 AONT wan_config_glb_status_web_app.cgi 6784 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:15:43.672477-05:00 AONT wan_config_glb_status_web_app.cgi 6784 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:46.202992-05:00 AONT show_wan_status_web_app.cgi 6841 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T07:15:46.220966-05:00 AONT show_wan_status_web_app.cgi 6841 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:46.255037-05:00 AONT show_wan_status_web_app.cgi 6846 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv6   
+[err] <131>1 2026-01-01T07:15:46.268433-05:00 AONT show_wan_status_web_app.cgi 6846 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:46.301285-05:00 AONT wan_config_glb_status_web_app.cgi 6850 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:15:46.302696-05:00 AONT wan_config_glb_status_web_app.cgi 6850 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:15:46.325634-05:00 AONT statistics_status_web_app.cgi 6844 - - RBAC:USER TYPE : 0 cgi statistics_status_web_app.cgi   
+[err] <131>1 2026-01-01T07:15:46.329023-05:00 AONT statistics_status_web_app.cgi 6844 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:16:48.421620-05:00 AONT cfgmgr 1882 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T07:18:37.834560-05:00 AONT cfgmgr 1882 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T07:18:37.936034-05:00 AONT cfgmgr 1882 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T07:21:04.772542-05:00 AONT login_web_app.cgi 8638 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T07:21:04.776144-05:00 AONT login_web_app.cgi 8638 - -  login_web_app.cgi method is GET  
+[err] <131>1 2026-01-01T07:21:05.190644-05:00 AONT web_customization_web_app.cgi 8676 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:21:05.190644-05:00 AONT web_customization_web_app.cgi 8676 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:21:05.190644-05:00 AONT web_customization_web_app.cgi 8676 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:21:05.195725-05:00 AONT web_customization_web_app.cgi 8676 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:21:05.197146-05:00 AONT web_customization_web_app.cgi 8676 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:21:05.202829-05:00 AONT web_customization_web_app.cgi 8676 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:21:05.204118-05:00 AONT web_customization_web_app.cgi 8676 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:21:07.032742-05:00 AONT main_web_app.cgi 8749 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:21:07.032742-05:00 AONT main_web_app.cgi 8749 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:21:07.033705-05:00 AONT syslog 8749 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:21:07.135651-05:00 AONT web_customization_web_app.cgi 8771 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:21:07.135651-05:00 AONT login_web_app.cgi 8753 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T07:21:07.135651-05:00 AONT web_customization_web_app.cgi 8771 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:21:07.135651-05:00 AONT web_customization_web_app.cgi 8771 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:21:07.135651-05:00 AONT login_web_app.cgi 8753 - -  login_web_app.cgi method is GET  
+[err] <131>1 2026-01-01T07:21:07.140423-05:00 AONT web_customization_web_app.cgi 8771 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:21:07.141849-05:00 AONT web_customization_web_app.cgi 8771 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:21:07.148371-05:00 AONT web_customization_web_app.cgi 8771 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:21:07.149807-05:00 AONT web_customization_web_app.cgi 8771 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:21:07.189436-05:00 AONT web_customization_web_app.cgi 8755 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:21:07.189436-05:00 AONT web_customization_web_app.cgi 8755 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:21:07.189436-05:00 AONT web_customization_web_app.cgi 8755 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T07:21:07.198359-05:00 AONT web_customization_web_app.cgi 8755 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T07:21:07.199843-05:00 AONT web_customization_web_app.cgi 8755 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T07:21:07.207042-05:00 AONT web_customization_web_app.cgi 8755 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T07:21:07.208111-05:00 AONT web_customization_web_app.cgi 8755 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T07:21:07.381802-05:00 AONT main_web_app.cgi 8879 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:21:07.381802-05:00 AONT main_web_app.cgi 8879 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:21:07.381802-05:00 AONT syslog 8879 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:21:07.692762-05:00 AONT main_web_app.cgi 8923 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:21:07.693557-05:00 AONT main_web_app.cgi 8923 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:21:07.694400-05:00 AONT syslog 8923 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:21:08.035870-05:00 AONT init_precache_web_app.cgi 8960 - - Parent CGImain process completed its job  
+[err] <131>1 2026-01-01T07:21:08.040195-05:00 AONT init_precache_web_app.cgi 8992 - - ---> service card PID starts -->  
+[err] <131>1 2026-01-01T07:21:08.040195-05:00 AONT init_precache_web_app.cgi 8992 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T07:21:08.042208-05:00 AONT init_precache_web_app.cgi 8992 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:21:08.265599-05:00 AONT init_precache_web_app.cgi 8992 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:21:08.265599-05:00 AONT init_precache_web_app.cgi 8992 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:21:08.271728-05:00 AONT init_precache_web_app.cgi 8991 - - Parent process completed its job  pid : 8992   
+[err] <131>1 2026-01-01T07:21:08.273665-05:00 AONT init_precache_web_app.cgi 8997 - - ---> Wi-Fi card PID starts --->  
+[err] <131>1 2026-01-01T07:21:08.273665-05:00 AONT init_precache_web_app.cgi 8997 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T07:21:08.273665-05:00 AONT init_precache_web_app.cgi 8997 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:21:08.275011-05:00 AONT init_precache_web_app.cgi 8997 - - Failed to get MLOEnabled from Datamodel  
+[err] <131>1 2026-01-01T07:21:08.872501-05:00 AONT init_precache_web_app.cgi 8997 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:21:08.873256-05:00 AONT init_precache_web_app.cgi 8997 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:21:08.880134-05:00 AONT init_precache_web_app.cgi 8991 - - Parent process completed its job  pid : 8997   
+[err] <131>1 2026-01-01T07:21:08.880948-05:00 AONT init_precache_web_app.cgi 8998 - - ---> LAN card PID starts --->  
+[err] <131>1 2026-01-01T07:21:08.880948-05:00 AONT init_precache_web_app.cgi 8998 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T07:21:08.880948-05:00 AONT init_precache_web_app.cgi 8998 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:21:09.390885-05:00 AONT init_precache_web_app.cgi 8998 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:21:09.391643-05:00 AONT init_precache_web_app.cgi 8998 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:21:09.398662-05:00 AONT init_precache_web_app.cgi 8991 - - Parent process completed its job  pid : 8998   
+[err] <131>1 2026-01-01T07:21:09.399514-05:00 AONT init_precache_web_app.cgi 8999 - - ---> topo card PID starts---->  
+[err] <131>1 2026-01-01T07:21:09.399514-05:00 AONT init_precache_web_app.cgi 8999 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T07:21:09.399514-05:00 AONT init_precache_web_app.cgi 8999 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:21:10.661285-05:00 AONT init_precache_web_app.cgi 8999 - - >>>> [cgi-webapp] Enters - get_device_details() >>>  
+[err] <131>1 2026-01-01T07:21:11.205296-05:00 AONT init_precache_web_app.cgi 8999 - - >>>> [cgi-webapp] read_output_client_file() !!!   
+[err] <131>1 2026-01-01T07:21:11.205296-05:00 AONT init_precache_web_app.cgi 8999 - - >>>> [cgi-webapp] Exit - get_device_details() !!!  
+[err] <131>1 2026-01-01T07:21:11.305537-05:00 AONT init_precache_web_app.cgi 8999 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:21:11.305537-05:00 AONT init_precache_web_app.cgi 8999 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:21:11.331264-05:00 AONT init_precache_web_app.cgi 8991 - - Parent process completed its job  pid : 8999   
+[err] <131>1 2026-01-01T07:21:11.331264-05:00 AONT init_precache_web_app.cgi 9008 - - ---> connected Device card PID starts --->  
+[err] <131>1 2026-01-01T07:21:11.331264-05:00 AONT init_precache_web_app.cgi 9008 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T07:21:11.331264-05:00 AONT init_precache_web_app.cgi 9008 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T07:21:11.449616-05:00 AONT init_precache_web_app.cgi 9008 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T07:21:11.450369-05:00 AONT init_precache_web_app.cgi 9008 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T07:21:11.461137-05:00 AONT init_precache_web_app.cgi 8991 - - Parent process completed its job  pid : 9008   
+[err] <131>1 2026-01-01T07:26:07.745529-05:00 AONT cfgmgr 1882 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T07:33:29.028654-05:00 AONT login_web_app.cgi 10913 - - Nokia SE_passwd_set_block_plcy has set!  
+[alert] <129>1 2026-01-01T07:33:29.031856-05:00 AONT syslog 10913 - - fscanf no file !  
+[err] <131>1 2026-01-01T07:33:29.304069-05:00 AONT main_web_app.cgi 10947 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:33:29.304689-05:00 AONT main_web_app.cgi 10947 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:33:29.305393-05:00 AONT syslog 10947 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:33:29.579721-05:00 AONT login_web_app.cgi 10982 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T07:33:29.607121-05:00 AONT login_web_app.cgi 10982 - - Nokia test login begin normalfailtimes =0 , superfailtimes=0 invalidaccountfailtimes=0  
+[err] <131>1 2026-01-01T07:33:29.610824-05:00 AONT login_web_app.cgi 10982 - - Nokia login hack!  
+[err] <131>1 2026-01-01T07:33:29.611447-05:00 AONT login_web_app.cgi 10982 - - ####### set is_hacker as 1   
+[err] <131>1 2026-01-01T07:33:29.662515-05:00 AONT login_web_app.cgi 10982 - - Nokia login pwdcheckret =-1,pcntFailTimes =1,pwaitTime =0!  
+[err] <131>1 2026-01-01T07:33:29.663074-05:00 AONT login_web_app.cgi 10982 - - [cgi-webapp]:Webgui invalid login attempt:1  
+[alert] <129>1 2026-01-01T07:33:29.668962-05:00 AONT syslog 10982 - - Web: invalid account clientip[192.168.1.4] responsecode [200 OK] errorcode [1,1]authorization failed  
+[err] <131>1 2026-01-01T07:33:39.259091-05:00 AONT login_web_app.cgi 11054 - - Nokia SE_passwd_set_block_plcy has set!  
+[alert] <129>1 2026-01-01T07:33:39.262109-05:00 AONT syslog 11054 - - fscanf no file !  
+[err] <131>1 2026-01-01T07:33:39.585903-05:00 AONT main_web_app.cgi 11088 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:33:39.586519-05:00 AONT main_web_app.cgi 11088 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:33:39.587111-05:00 AONT syslog 11088 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:33:39.806068-05:00 AONT login_web_app.cgi 11121 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T07:33:39.832078-05:00 AONT login_web_app.cgi 11121 - - Nokia test login begin normalfailtimes =0 , superfailtimes=0 invalidaccountfailtimes=1  
+[err] <131>1 2026-01-01T07:33:39.836067-05:00 AONT login_web_app.cgi 11121 - - Nokia login hack!  
+[err] <131>1 2026-01-01T07:33:39.836680-05:00 AONT login_web_app.cgi 11121 - - ####### set is_hacker as 1   
+[err] <131>1 2026-01-01T07:33:39.880808-05:00 AONT login_web_app.cgi 11121 - - Nokia login pwdcheckret =-1,pcntFailTimes =2,pwaitTime =0!  
+[err] <131>1 2026-01-01T07:33:39.881364-05:00 AONT login_web_app.cgi 11121 - - [cgi-webapp]:Webgui invalid login attempt:2  
+[alert] <129>1 2026-01-01T07:33:39.887206-05:00 AONT syslog 11121 - - Web: invalid account clientip[192.168.1.4] responsecode [200 OK] errorcode [1,1]authorization failed  
+[err] <131>1 2026-01-01T07:33:47.958270-05:00 AONT login_web_app.cgi 11180 - - Nokia SE_passwd_set_block_plcy has set!  
+[alert] <129>1 2026-01-01T07:33:47.961495-05:00 AONT syslog 11180 - - fscanf no file !  
+[err] <131>1 2026-01-01T07:33:48.215523-05:00 AONT main_web_app.cgi 11214 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:33:48.215523-05:00 AONT main_web_app.cgi 11214 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:33:48.215523-05:00 AONT syslog 11214 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:33:48.488104-05:00 AONT login_web_app.cgi 11247 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T07:33:48.514553-05:00 AONT login_web_app.cgi 11247 - - Nokia test login begin normalfailtimes =0 , superfailtimes=0 invalidaccountfailtimes=2  
+[err] <131>1 2026-01-01T07:33:48.518917-05:00 AONT login_web_app.cgi 11247 - - Nokia login hack!  
+[err] <131>1 2026-01-01T07:33:48.518917-05:00 AONT login_web_app.cgi 11247 - - ####### set is_hacker as 1   
+[err] <131>1 2026-01-01T07:33:48.563111-05:00 AONT login_web_app.cgi 11247 - - Nokia login pwdcheckret =-1,pcntFailTimes =3,pwaitTime =0!  
+[alert] <129>1 2026-01-01T07:33:48.569296-05:00 AONT syslog 11247 - - Web: invalid account clientip[192.168.1.4] responsecode [200 OK] errorcode [1,1]authorization failed  
+[err] <131>1 2026-01-01T07:33:52.022794-05:00 AONT login_web_app.cgi 11286 - - Nokia SE_passwd_set_block_plcy has set!  
+[alert] <129>1 2026-01-01T07:33:52.025999-05:00 AONT syslog 11286 - - fscanf no file !  
+[err] <131>1 2026-01-01T07:33:52.361724-05:00 AONT main_web_app.cgi 11320 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T07:33:52.362342-05:00 AONT main_web_app.cgi 11320 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T07:33:52.362935-05:00 AONT syslog 11320 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T07:33:52.577940-05:00 AONT login_web_app.cgi 11353 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T07:33:52.604252-05:00 AONT login_web_app.cgi 11353 - - Nokia test login begin normalfailtimes =0 , superfailtimes=0 invalidaccountfailtimes=3  
+[err] <131>1 2026-01-01T07:33:52.608705-05:00 AONT login_web_app.cgi 11353 - - Nokia login hack!  
+[err] <131>1 2026-01-01T07:33:52.609315-05:00 AONT login_web_app.cgi 11353 - - ####### set is_hacker as 1   
+[err] <131>1 2026-01-01T07:33:52.696662-05:00 AONT login_web_app.cgi 11353 - - Nokia login pwdcheckret =-1,pcntFailTimes =4,pwaitTime =60!  
+[alert] <129>1 2026-01-01T07:33:52.703101-05:00 AONT syslog 11353 - - Web: invalid account clientip[192.168.1.4] responsecode [200 OK] errorcode [1,1]authorization failed  
+[err] <131>1 2026-01-01T07:50:41.121431-05:00 AONT cfgmgr 1882 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T08:10:24.648152-05:00 AONT index.cgi 17164 - - Numbers in the string:   
+[err] <131>1 2026-01-01T08:10:24.648152-05:00 AONT index.cgi 17164 - - 1  
+[err] <131>1 2026-01-01T08:10:24.649184-05:00 AONT index.cgi 17164 - - Numbers in the string:   
+[err] <131>1 2026-01-01T08:10:24.649781-05:00 AONT index.cgi 17164 - - 1  
+[err] <131>1 2026-01-01T08:10:24.650327-05:00 AONT index.cgi 17164 - - 2  
+[err] <131>1 2026-01-01T08:10:24.650861-05:00 AONT index.cgi 17164 - - 3  
+[err] <131>1 2026-01-01T08:10:26.695140-05:00 AONT web_customization_web_app.cgi 17235 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:10:26.696363-05:00 AONT web_customization_web_app.cgi 17235 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:10:26.697321-05:00 AONT web_customization_web_app.cgi 17235 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:10:26.699737-05:00 AONT web_customization_web_app.cgi 17235 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:10:26.704303-05:00 AONT web_customization_web_app.cgi 17235 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:10:26.714201-05:00 AONT main_web_app.cgi 17227 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:10:26.714201-05:00 AONT main_web_app.cgi 17227 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:10:26.714201-05:00 AONT syslog 17227 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:10:26.715712-05:00 AONT login_web_app.cgi 17229 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T08:10:26.717130-05:00 AONT web_customization_web_app.cgi 17235 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T08:10:26.722113-05:00 AONT web_customization_web_app.cgi 17230 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:10:26.722113-05:00 AONT login_web_app.cgi 17229 - -  login_web_app.cgi method is GET  
+[err] <131>1 2026-01-01T08:10:26.722113-05:00 AONT web_customization_web_app.cgi 17230 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:10:26.722113-05:00 AONT web_customization_web_app.cgi 17230 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:10:26.725497-05:00 AONT web_customization_web_app.cgi 17230 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:10:26.727817-05:00 AONT web_customization_web_app.cgi 17230 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:10:26.733880-05:00 AONT web_customization_web_app.cgi 17235 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T08:10:26.741997-05:00 AONT web_customization_web_app.cgi 17230 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T08:10:26.745133-05:00 AONT web_customization_web_app.cgi 17230 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T08:10:26.967845-05:00 AONT main_web_app.cgi 17352 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:10:26.967845-05:00 AONT main_web_app.cgi 17352 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:10:26.967845-05:00 AONT syslog 17352 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:10:27.200026-05:00 AONT main_web_app.cgi 17387 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:10:27.200642-05:00 AONT main_web_app.cgi 17387 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:10:27.201235-05:00 AONT syslog 17387 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:10:27.436921-05:00 AONT init_precache_web_app.cgi 17418 - - Parent CGImain process completed its job  
+[err] <131>1 2026-01-01T08:10:27.442226-05:00 AONT init_precache_web_app.cgi 17450 - - ---> service card PID starts -->  
+[err] <131>1 2026-01-01T08:10:27.442226-05:00 AONT init_precache_web_app.cgi 17450 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:10:27.442226-05:00 AONT init_precache_web_app.cgi 17450 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:10:27.643315-05:00 AONT init_precache_web_app.cgi 17450 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:10:27.643315-05:00 AONT init_precache_web_app.cgi 17450 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:10:27.650327-05:00 AONT init_precache_web_app.cgi 17449 - - Parent process completed its job  pid : 17450   
+[err] <131>1 2026-01-01T08:10:27.650917-05:00 AONT init_precache_web_app.cgi 17451 - - ---> Wi-Fi card PID starts --->  
+[err] <131>1 2026-01-01T08:10:27.650917-05:00 AONT init_precache_web_app.cgi 17451 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:10:27.650917-05:00 AONT init_precache_web_app.cgi 17451 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:10:27.650917-05:00 AONT init_precache_web_app.cgi 17451 - - Failed to get MLOEnabled from Datamodel  
+[err] <131>1 2026-01-01T08:10:28.206143-05:00 AONT init_precache_web_app.cgi 17451 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:10:28.206885-05:00 AONT init_precache_web_app.cgi 17451 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:10:28.213832-05:00 AONT init_precache_web_app.cgi 17449 - - Parent process completed its job  pid : 17451   
+[err] <131>1 2026-01-01T08:10:28.214728-05:00 AONT init_precache_web_app.cgi 17457 - - ---> LAN card PID starts --->  
+[err] <131>1 2026-01-01T08:10:28.214728-05:00 AONT init_precache_web_app.cgi 17457 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:10:28.214728-05:00 AONT init_precache_web_app.cgi 17457 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:10:28.738041-05:00 AONT init_precache_web_app.cgi 17457 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:10:28.738041-05:00 AONT init_precache_web_app.cgi 17457 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:10:28.744843-05:00 AONT init_precache_web_app.cgi 17449 - - Parent process completed its job  pid : 17457   
+[err] <131>1 2026-01-01T08:10:28.745478-05:00 AONT init_precache_web_app.cgi 17458 - - ---> topo card PID starts---->  
+[err] <131>1 2026-01-01T08:10:28.748031-05:00 AONT init_precache_web_app.cgi 17458 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:10:28.748031-05:00 AONT init_precache_web_app.cgi 17458 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:10:30.046889-05:00 AONT init_precache_web_app.cgi 17458 - - >>>> [cgi-webapp] Enters - get_device_details() >>>  
+[err] <131>1 2026-01-01T08:10:30.601631-05:00 AONT init_precache_web_app.cgi 17458 - - >>>> [cgi-webapp] read_output_client_file() !!!   
+[err] <131>1 2026-01-01T08:10:30.601631-05:00 AONT init_precache_web_app.cgi 17458 - - >>>> [cgi-webapp] Exit - get_device_details() !!!  
+[err] <131>1 2026-01-01T08:10:30.693976-05:00 AONT init_precache_web_app.cgi 17458 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:10:30.694688-05:00 AONT init_precache_web_app.cgi 17458 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:10:30.727938-05:00 AONT init_precache_web_app.cgi 17449 - - Parent process completed its job  pid : 17458   
+[err] <131>1 2026-01-01T08:10:30.727938-05:00 AONT init_precache_web_app.cgi 17468 - - ---> connected Device card PID starts --->  
+[err] <131>1 2026-01-01T08:10:30.727938-05:00 AONT init_precache_web_app.cgi 17468 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:10:30.727938-05:00 AONT init_precache_web_app.cgi 17468 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:10:30.862126-05:00 AONT init_precache_web_app.cgi 17468 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:10:30.865499-05:00 AONT init_precache_web_app.cgi 17468 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:10:30.869592-05:00 AONT init_precache_web_app.cgi 17449 - - Parent process completed its job  pid : 17468   
+[crit] <130>1 2026-01-01T08:11:30.348186-05:00 AONT rgwd 1693 - - restarting ndk_udhcpd due to config changes, flag=1  
+[crit] <130>1 2026-01-01T08:11:32.385400-05:00 AONT rgwd 1693 - - restarting ndk_udhcpd due to config changes, flag=0  
+[err] <131>1 2026-01-01T08:12:27.669715-05:00 AONT cfgmgr 1889 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T08:12:27.765288-05:00 AONT cfgmgr 1889 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T08:12:35.281454-05:00 AONT cfgmgr 1889 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T08:12:35.412200-05:00 AONT cfgmgr 1889 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T08:12:36.789361-05:00 AONT web_customization_web_app.cgi 4716 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:12:36.790670-05:00 AONT web_customization_web_app.cgi 4716 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:12:36.791898-05:00 AONT web_customization_web_app.cgi 4716 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:12:36.795227-05:00 AONT web_customization_web_app.cgi 4716 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:12:36.797732-05:00 AONT web_customization_web_app.cgi 4716 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:12:36.805776-05:00 AONT web_customization_web_app.cgi 4716 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T08:12:36.808867-05:00 AONT web_customization_web_app.cgi 4716 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T08:12:36.930522-05:00 AONT login_web_app.cgi 4715 - - Nokia file /tmp/loginConfig do not exist!  
+[err] <131>1 2026-01-01T08:12:36.931690-05:00 AONT web_customization_web_app.cgi 4719 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:12:36.932724-05:00 AONT main_web_app.cgi 4713 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:12:36.932724-05:00 AONT main_web_app.cgi 4713 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:12:36.932724-05:00 AONT syslog 4713 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:12:36.933924-05:00 AONT web_customization_web_app.cgi 4719 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:12:36.935569-05:00 AONT web_customization_web_app.cgi 4719 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:12:36.938803-05:00 AONT web_customization_web_app.cgi 4719 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:12:36.940941-05:00 AONT web_customization_web_app.cgi 4719 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:12:36.948267-05:00 AONT web_customization_web_app.cgi 4719 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T08:12:36.950840-05:00 AONT web_customization_web_app.cgi 4719 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T08:12:37.141984-05:00 AONT login_web_app.cgi 4715 - - Nokia maxCntAuthTries = 4;startTimer=60;timerMode=0  
+[err] <131>1 2026-01-01T08:12:37.141984-05:00 AONT login_web_app.cgi 4715 - - Nokia sourceeip =192.168.1.3  
+[err] <131>1 2026-01-01T08:12:37.241994-05:00 AONT main_web_app.cgi 4842 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:12:37.242752-05:00 AONT main_web_app.cgi 4842 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:12:37.243508-05:00 AONT syslog 4842 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:12:37.356867-05:00 AONT login_web_app.cgi 4715 - - Nokia SE_passwd_set_block_plcy 1 success  
+[err] <131>1 2026-01-01T08:12:37.539199-05:00 AONT main_web_app.cgi 4896 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:12:37.539199-05:00 AONT main_web_app.cgi 4896 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:12:37.540149-05:00 AONT syslog 4896 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:12:37.578719-05:00 AONT login_web_app.cgi 4715 - - Nokia SE_passwd_set_block_plcy 2 success  
+[err] <131>1 2026-01-01T08:12:37.866586-05:00 AONT login_web_app.cgi 4715 - - Nokia SE_passwd_set_block_plcy 3 success  
+[err] <131>1 2026-01-01T08:12:37.870479-05:00 AONT login_web_app.cgi 4715 - -  login_web_app.cgi method is GET  
+[err] <131>1 2026-01-01T08:12:37.914305-05:00 AONT init_precache_web_app.cgi 4950 - - Parent CGImain process completed its job  
+[err] <131>1 2026-01-01T08:12:37.917693-05:00 AONT init_precache_web_app.cgi 5017 - - ---> service card PID starts -->  
+[err] <131>1 2026-01-01T08:12:37.918357-05:00 AONT init_precache_web_app.cgi 5017 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T08:12:37.920544-05:00 AONT init_precache_web_app.cgi 5017 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:12:38.133087-05:00 AONT init_precache_web_app.cgi 5017 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:12:38.133087-05:00 AONT init_precache_web_app.cgi 5017 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:12:38.136097-05:00 AONT init_precache_web_app.cgi 5016 - - Parent process completed its job  pid : 5017   
+[err] <131>1 2026-01-01T08:12:38.136930-05:00 AONT init_precache_web_app.cgi 5020 - - ---> Wi-Fi card PID starts --->  
+[err] <131>1 2026-01-01T08:12:38.136930-05:00 AONT init_precache_web_app.cgi 5020 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T08:12:38.136930-05:00 AONT init_precache_web_app.cgi 5020 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:12:38.136930-05:00 AONT init_precache_web_app.cgi 5020 - - Failed to get MLOEnabled from Datamodel  
+[err] <131>1 2026-01-01T08:12:38.696578-05:00 AONT init_precache_web_app.cgi 5020 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:12:38.696578-05:00 AONT init_precache_web_app.cgi 5020 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:12:38.703057-05:00 AONT init_precache_web_app.cgi 5016 - - Parent process completed its job  pid : 5020   
+[err] <131>1 2026-01-01T08:12:38.703852-05:00 AONT init_precache_web_app.cgi 5029 - - ---> LAN card PID starts --->  
+[err] <131>1 2026-01-01T08:12:38.703852-05:00 AONT init_precache_web_app.cgi 5029 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T08:12:38.703852-05:00 AONT init_precache_web_app.cgi 5029 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:12:39.249098-05:00 AONT init_precache_web_app.cgi 5029 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:12:39.249098-05:00 AONT init_precache_web_app.cgi 5029 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:12:39.255511-05:00 AONT init_precache_web_app.cgi 5016 - - Parent process completed its job  pid : 5029   
+[err] <131>1 2026-01-01T08:12:39.256406-05:00 AONT init_precache_web_app.cgi 5037 - - ---> topo card PID starts---->  
+[err] <131>1 2026-01-01T08:12:39.256406-05:00 AONT init_precache_web_app.cgi 5037 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T08:12:39.256406-05:00 AONT init_precache_web_app.cgi 5037 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:12:40.535270-05:00 AONT init_precache_web_app.cgi 5037 - - >>>> [cgi-webapp] Enters - get_device_details() >>>  
+[err] <131>1 2026-01-01T08:12:41.207763-05:00 AONT init_precache_web_app.cgi 5037 - - >>>> [cgi-webapp] read_output_client_file() !!!   
+[err] <131>1 2026-01-01T08:12:41.207763-05:00 AONT init_precache_web_app.cgi 5037 - - >>>> [cgi-webapp] Exit - get_device_details() !!!  
+[err] <131>1 2026-01-01T08:12:41.298591-05:00 AONT init_precache_web_app.cgi 5037 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:12:41.299292-05:00 AONT init_precache_web_app.cgi 5037 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:12:41.339333-05:00 AONT init_precache_web_app.cgi 5016 - - Parent process completed its job  pid : 5037   
+[err] <131>1 2026-01-01T08:12:41.340157-05:00 AONT init_precache_web_app.cgi 5082 - - ---> connected Device card PID starts --->  
+[err] <131>1 2026-01-01T08:12:41.340157-05:00 AONT init_precache_web_app.cgi 5082 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T08:12:41.340157-05:00 AONT init_precache_web_app.cgi 5082 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:12:41.446639-05:00 AONT init_precache_web_app.cgi 5082 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:12:41.446639-05:00 AONT init_precache_web_app.cgi 5082 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:12:41.452736-05:00 AONT init_precache_web_app.cgi 5016 - - Parent process completed its job  pid : 5082   
+[err] <131>1 2026-01-01T08:13:03.933689-05:00 AONT login_web_app.cgi 5278 - - Nokia SE_passwd_set_block_plcy has set!  
+[alert] <129>1 2026-01-01T08:13:03.936863-05:00 AONT syslog 5278 - - fscanf no file !  
+[err] <131>1 2026-01-01T08:13:04.201025-05:00 AONT main_web_app.cgi 5310 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:13:04.201642-05:00 AONT main_web_app.cgi 5310 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:13:04.202236-05:00 AONT syslog 5310 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:13:04.411623-05:00 AONT login_web_app.cgi 5341 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T08:13:04.438158-05:00 AONT login_web_app.cgi 5341 - - Nokia test login begin normalfailtimes =0 , superfailtimes=0 invalidaccountfailtimes=0  
+[err] <131>1 2026-01-01T08:13:04.442584-05:00 AONT login_web_app.cgi 5341 - - Nokia login super user!  
+[err] <131>1 2026-01-01T08:13:04.509624-05:00 AONT login_web_app.cgi 5341 - - Nokia login pwdcheckret =-1,pcntFailTimes =1,pwaitTime =0!  
+[err] <131>1 2026-01-01T08:13:04.510189-05:00 AONT login_web_app.cgi 5341 - - [cgi-webapp]:Webgui invalid login attempt:1  
+[alert] <129>1 2026-01-01T08:13:04.516066-05:00 AONT syslog 5341 - - Web: admin account [AdminGPON] clientip [192.168.1.3] responsecode [200 OK] errorcode [1,1] authorization failed  
+[err] <131>1 2026-01-01T08:13:14.323857-05:00 AONT cfgmgr 1889 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T08:17:21.798773-05:00 AONT login_web_app.cgi 6239 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T08:17:21.809888-05:00 AONT login_web_app.cgi 6239 - -  login_web_app.cgi method is GET  
+[err] <131>1 2026-01-01T08:17:22.037036-05:00 AONT web_customization_web_app.cgi 6247 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:17:22.037036-05:00 AONT web_customization_web_app.cgi 6247 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:17:22.037036-05:00 AONT web_customization_web_app.cgi 6247 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:17:22.042536-05:00 AONT main_web_app.cgi 6237 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:17:22.042536-05:00 AONT main_web_app.cgi 6237 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:17:22.042536-05:00 AONT syslog 6237 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:17:22.042536-05:00 AONT web_customization_web_app.cgi 6247 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:17:22.042536-05:00 AONT web_customization_web_app.cgi 6247 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:17:22.047713-05:00 AONT web_customization_web_app.cgi 6240 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:17:22.047713-05:00 AONT web_customization_web_app.cgi 6240 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:17:22.047713-05:00 AONT web_customization_web_app.cgi 6240 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:17:22.047713-05:00 AONT web_customization_web_app.cgi 6240 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:17:22.047713-05:00 AONT web_customization_web_app.cgi 6247 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T08:17:22.051096-05:00 AONT web_customization_web_app.cgi 6247 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T08:17:22.051096-05:00 AONT web_customization_web_app.cgi 6240 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:17:22.058891-05:00 AONT web_customization_web_app.cgi 6240 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T08:17:22.060246-05:00 AONT web_customization_web_app.cgi 6240 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T08:17:22.280555-05:00 AONT main_web_app.cgi 6367 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:17:22.281171-05:00 AONT main_web_app.cgi 6367 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:17:22.281770-05:00 AONT syslog 6367 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:17:22.510266-05:00 AONT main_web_app.cgi 6401 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:17:22.510881-05:00 AONT main_web_app.cgi 6401 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:17:22.511479-05:00 AONT syslog 6401 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:17:22.736598-05:00 AONT init_precache_web_app.cgi 6433 - - Parent CGImain process completed its job  
+[err] <131>1 2026-01-01T08:17:22.741969-05:00 AONT init_precache_web_app.cgi 6465 - - ---> service card PID starts -->  
+[err] <131>1 2026-01-01T08:17:22.741969-05:00 AONT init_precache_web_app.cgi 6465 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:17:22.741969-05:00 AONT init_precache_web_app.cgi 6465 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:17:22.955902-05:00 AONT init_precache_web_app.cgi 6465 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:17:22.955902-05:00 AONT init_precache_web_app.cgi 6465 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:17:22.961966-05:00 AONT init_precache_web_app.cgi 6464 - - Parent process completed its job  pid : 6465   
+[err] <131>1 2026-01-01T08:17:22.964048-05:00 AONT init_precache_web_app.cgi 6466 - - ---> Wi-Fi card PID starts --->  
+[err] <131>1 2026-01-01T08:17:22.964757-05:00 AONT init_precache_web_app.cgi 6466 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:17:22.965467-05:00 AONT init_precache_web_app.cgi 6466 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:17:22.966455-05:00 AONT init_precache_web_app.cgi 6466 - - Failed to get MLOEnabled from Datamodel  
+[err] <131>1 2026-01-01T08:17:23.511207-05:00 AONT init_precache_web_app.cgi 6466 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:17:23.511954-05:00 AONT init_precache_web_app.cgi 6466 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:17:23.518845-05:00 AONT init_precache_web_app.cgi 6464 - - Parent process completed its job  pid : 6466   
+[err] <131>1 2026-01-01T08:17:23.520133-05:00 AONT init_precache_web_app.cgi 6467 - - ---> LAN card PID starts --->  
+[err] <131>1 2026-01-01T08:17:23.520815-05:00 AONT init_precache_web_app.cgi 6467 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:17:23.521529-05:00 AONT init_precache_web_app.cgi 6467 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:17:24.030687-05:00 AONT init_precache_web_app.cgi 6467 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:17:24.031436-05:00 AONT init_precache_web_app.cgi 6467 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:17:24.038453-05:00 AONT init_precache_web_app.cgi 6464 - - Parent process completed its job  pid : 6467   
+[err] <131>1 2026-01-01T08:17:24.039745-05:00 AONT init_precache_web_app.cgi 6468 - - ---> topo card PID starts---->  
+[err] <131>1 2026-01-01T08:17:24.040421-05:00 AONT init_precache_web_app.cgi 6468 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:17:24.041131-05:00 AONT init_precache_web_app.cgi 6468 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:17:25.272400-05:00 AONT init_precache_web_app.cgi 6468 - - >>>> [cgi-webapp] Enters - get_device_details() >>>  
+[err] <131>1 2026-01-01T08:17:25.850910-05:00 AONT init_precache_web_app.cgi 6468 - - >>>> [cgi-webapp] read_output_client_file() !!!   
+[err] <131>1 2026-01-01T08:17:25.851574-05:00 AONT init_precache_web_app.cgi 6468 - - >>>> [cgi-webapp] Exit - get_device_details() !!!  
+[err] <131>1 2026-01-01T08:17:25.949432-05:00 AONT init_precache_web_app.cgi 6468 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:17:25.950137-05:00 AONT init_precache_web_app.cgi 6468 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:17:26.012664-05:00 AONT init_precache_web_app.cgi 6464 - - Parent process completed its job  pid : 6468   
+[err] <131>1 2026-01-01T08:17:26.015161-05:00 AONT init_precache_web_app.cgi 6476 - - ---> connected Device card PID starts --->  
+[err] <131>1 2026-01-01T08:17:26.015854-05:00 AONT init_precache_web_app.cgi 6476 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:17:26.016579-05:00 AONT init_precache_web_app.cgi 6476 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:17:26.126882-05:00 AONT init_precache_web_app.cgi 6476 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:17:26.126882-05:00 AONT init_precache_web_app.cgi 6476 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:17:26.138571-05:00 AONT init_precache_web_app.cgi 6464 - - Parent process completed its job  pid : 6476   
+[err] <131>1 2026-01-01T08:18:54.024808-05:00 AONT login_web_app.cgi 6700 - - Nokia SE_passwd_set_block_plcy has set!  
+[alert] <129>1 2026-01-01T08:18:54.027964-05:00 AONT syslog 6700 - - fscanf no file !  
+[err] <131>1 2026-01-01T08:18:54.292530-05:00 AONT main_web_app.cgi 6732 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:18:54.293213-05:00 AONT main_web_app.cgi 6732 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:18:54.293823-05:00 AONT syslog 6732 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:18:54.503870-05:00 AONT login_web_app.cgi 6763 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T08:18:54.533126-05:00 AONT login_web_app.cgi 6763 - - Nokia test login begin normalfailtimes =0 , superfailtimes=1 invalidaccountfailtimes=0  
+[err] <131>1 2026-01-01T08:18:54.534826-05:00 AONT login_web_app.cgi 6763 - - Nokia login Normal user!  
+[err] <131>1 2026-01-01T08:18:54.648159-05:00 AONT login_web_app.cgi 6763 - - Nokia login pwdcheckret =0,pcntFailTimes =0,pwaitTime =0!  
+[err] <131>1 2026-01-01T08:18:54.669515-05:00 AONT login_web_app.cgi 6763 - - Numbers in the string:   
+[err] <131>1 2026-01-01T08:18:54.669515-05:00 AONT login_web_app.cgi 6763 - - 1  
+[err] <131>1 2026-01-01T08:18:54.669515-05:00 AONT login_web_app.cgi 6763 - - Numbers in the string:   
+[err] <131>1 2026-01-01T08:18:54.669515-05:00 AONT login_web_app.cgi 6763 - - 1  
+[err] <131>1 2026-01-01T08:18:54.669515-05:00 AONT login_web_app.cgi 6763 - - 2  
+[err] <131>1 2026-01-01T08:18:54.669515-05:00 AONT login_web_app.cgi 6763 - - 3  
+[err] <131>1 2026-01-01T08:18:54.890379-05:00 AONT capabilities_status_web_app.cgi 6804 - - INFO: User type = 0   
+[err] <131>1 2026-01-01T08:18:54.894932-05:00 AONT capabilities_status_web_app.cgi 6804 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:18:54.896841-05:00 AONT capabilities_status_web_app.cgi 6804 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:18:54.949291-05:00 AONT capabilities_status_web_app.cgi 6804 - - Successfully modified the json content   
+[err] <131>1 2026-01-01T08:18:54.951069-05:00 AONT capabilities_status_web_app.cgi 6804 - - INFO: File path = /tmp/Temp.json   
+[err] <131>1 2026-01-01T08:18:55.878143-05:00 AONT container_management_status_web_app.cgi 6848 - - RBAC:USER TYPE : 0 cgi container_management_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:18:55.882047-05:00 AONT container_management_status_web_app.cgi 6848 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:18:55.899118-05:00 AONT container_management_status_web_app.cgi 6848 - - RBAC: ERROR: Authentication failed for user!!!  
+[err] <131>1 2026-01-01T08:18:55.907548-05:00 AONT device_home_nw_client_status_web_app.cgi 6851 - - RBAC:USER TYPE : 0 cgi device_home_nw_client_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:18:55.910278-05:00 AONT device_home_nw_client_status_web_app.cgi 6851 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:18:56.186028-05:00 AONT wan_config_glb_status_web_app.cgi 6845 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:18:56.188825-05:00 AONT wan_config_glb_status_web_app.cgi 6845 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:18:56.201525-05:00 AONT speed_test_tr143_status_web_app.cgi 6843 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T08:18:56.206007-05:00 AONT speed_test_tr143_status_web_app.cgi 6843 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:18:56.251596-05:00 AONT web_customization_web_app.cgi 6846 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:18:56.253077-05:00 AONT web_customization_web_app.cgi 6846 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:18:56.254393-05:00 AONT web_customization_web_app.cgi 6846 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:18:56.273328-05:00 AONT radio_receiver_status_web_app.cgi 6891 - - RBAC:USER TYPE : 0 cgi radio_receiver_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:18:56.274908-05:00 AONT dashboard_status_web_app.cgi 6852 - - RBAC:USER TYPE : 0 cgi dashboard_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:18:56.277564-05:00 AONT radio_receiver_status_web_app.cgi 6891 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:18:56.277564-05:00 AONT dashboard_status_web_app.cgi 6852 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:18:56.285011-05:00 AONT web_customization_web_app.cgi 6846 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:18:56.291213-05:00 AONT web_customization_web_app.cgi 6846 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:18:56.298184-05:00 AONT radio_receiver_status_web_app.cgi 6891 - - RBAC: ERROR: Authentication failed for user!!!  
+[err] <131>1 2026-01-01T08:18:56.305182-05:00 AONT web_customization_web_app.cgi 6846 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T08:18:56.312748-05:00 AONT web_customization_web_app.cgi 6846 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T08:18:56.593394-05:00 AONT speed_test_tr143_status_web_app.cgi 7066 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T08:18:56.597088-05:00 AONT speed_test_tr143_status_web_app.cgi 7066 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:18:57.250026-05:00 AONT speed_test_tr143_status_web_app.cgi 7098 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T08:18:57.255740-05:00 AONT speed_test_tr143_status_web_app.cgi 7098 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:19:00.417263-05:00 AONT overview_status_web_app.cgi 7137 - - RBAC:USER TYPE : 0 cgi overview_status_web_app.cgi?cache   
+[err] <131>1 2026-01-01T08:19:00.420661-05:00 AONT overview_status_web_app.cgi 7137 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:19:00.437621-05:00 AONT overview_status_web_app.cgi 7137 - - [cgi-webapp]: Starting overview_status_web_app.cgi >>>  
+[err] <131>1 2026-01-01T08:19:01.693465-05:00 AONT pon_status_web_app.cgi 7186 - - RBAC:USER TYPE : 0 cgi pon_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:19:01.696172-05:00 AONT pon_status_web_app.cgi 7186 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:19:04.072428-05:00 AONT wan_config_glb_status_web_app.cgi 7221 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:19:04.075853-05:00 AONT wan_config_glb_status_web_app.cgi 7221 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[crit] <130>1 2026-01-01T08:20:01.311297-05:00 AONT rgwd 1691 - - restarting ndk_udhcpd due to config changes, flag=1  
+[crit] <130>1 2026-01-01T08:20:03.450550-05:00 AONT rgwd 1691 - - restarting ndk_udhcpd due to config changes, flag=0  
+[err] <131>1 2026-01-01T08:20:58.247395-05:00 AONT cfgmgr 1906 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T08:20:58.345585-05:00 AONT cfgmgr 1906 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T08:20:58.444416-05:00 AONT cfgmgr 1906 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T08:20:58.548413-05:00 AONT cfgmgr 1906 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T08:20:58.596556-05:00 AONT cfgmgr 1906 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T08:20:58.823635-05:00 AONT cfgmgr 1906 - - ha_notifyDeviceMapInfo: failed to get dhcpmon/dnsmasq id  ubus object  
+[err] <131>1 2026-01-01T08:21:31.842062-05:00 AONT login_web_app.cgi 5023 - - Nokia file /tmp/loginConfig do not exist!  
+[err] <131>1 2026-01-01T08:21:31.988682-05:00 AONT login_web_app.cgi 5023 - - Nokia maxCntAuthTries = 4;startTimer=60;timerMode=0  
+[err] <131>1 2026-01-01T08:21:31.988682-05:00 AONT login_web_app.cgi 5023 - - Nokia sourceeip =192.168.1.3  
+[err] <131>1 2026-01-01T08:21:32.162506-05:00 AONT login_web_app.cgi 5023 - - Nokia SE_passwd_set_block_plcy 1 success  
+[err] <131>1 2026-01-01T08:21:32.335935-05:00 AONT login_web_app.cgi 5023 - - Nokia SE_passwd_set_block_plcy 2 success  
+[err] <131>1 2026-01-01T08:21:32.522390-05:00 AONT login_web_app.cgi 5023 - - Nokia SE_passwd_set_block_plcy 3 success  
+[err] <131>1 2026-01-01T08:21:32.525279-05:00 AONT login_web_app.cgi 5023 - -  login_web_app.cgi method is GET  
+[err] <131>1 2026-01-01T08:21:32.863833-05:00 AONT web_customization_web_app.cgi 5123 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:21:32.863833-05:00 AONT web_customization_web_app.cgi 5123 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:21:32.863833-05:00 AONT web_customization_web_app.cgi 5123 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:21:32.869282-05:00 AONT web_customization_web_app.cgi 5123 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:21:32.870564-05:00 AONT web_customization_web_app.cgi 5123 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:21:32.876489-05:00 AONT web_customization_web_app.cgi 5123 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T08:21:32.877912-05:00 AONT web_customization_web_app.cgi 5123 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T08:21:32.906081-05:00 AONT init_precache_web_app.cgi 5121 - - Parent CGImain process completed its job  
+[err] <131>1 2026-01-01T08:21:32.911578-05:00 AONT init_precache_web_app.cgi 5186 - - ---> service card PID starts -->  
+[err] <131>1 2026-01-01T08:21:32.911578-05:00 AONT init_precache_web_app.cgi 5186 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T08:21:32.911578-05:00 AONT init_precache_web_app.cgi 5186 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:21:33.128866-05:00 AONT init_precache_web_app.cgi 5186 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:21:33.129602-05:00 AONT init_precache_web_app.cgi 5186 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:21:33.136814-05:00 AONT init_precache_web_app.cgi 5185 - - Parent process completed its job  pid : 5186   
+[err] <131>1 2026-01-01T08:21:33.137682-05:00 AONT init_precache_web_app.cgi 5187 - - ---> Wi-Fi card PID starts --->  
+[err] <131>1 2026-01-01T08:21:33.137682-05:00 AONT init_precache_web_app.cgi 5187 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T08:21:33.137682-05:00 AONT init_precache_web_app.cgi 5187 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:21:33.137682-05:00 AONT init_precache_web_app.cgi 5187 - - Failed to get MLOEnabled from Datamodel  
+[err] <131>1 2026-01-01T08:21:33.747107-05:00 AONT init_precache_web_app.cgi 5187 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:21:33.748147-05:00 AONT init_precache_web_app.cgi 5187 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:21:33.755606-05:00 AONT init_precache_web_app.cgi 5185 - - Parent process completed its job  pid : 5187   
+[err] <131>1 2026-01-01T08:21:33.757085-05:00 AONT init_precache_web_app.cgi 5188 - - ---> LAN card PID starts --->  
+[err] <131>1 2026-01-01T08:21:33.760214-05:00 AONT init_precache_web_app.cgi 5188 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T08:21:33.761103-05:00 AONT init_precache_web_app.cgi 5188 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:21:34.411002-05:00 AONT init_precache_web_app.cgi 5188 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:21:34.411002-05:00 AONT init_precache_web_app.cgi 5188 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:21:34.448437-05:00 AONT init_precache_web_app.cgi 5185 - - Parent process completed its job  pid : 5188   
+[err] <131>1 2026-01-01T08:21:34.449835-05:00 AONT init_precache_web_app.cgi 5208 - - ---> topo card PID starts---->  
+[err] <131>1 2026-01-01T08:21:34.449835-05:00 AONT init_precache_web_app.cgi 5208 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T08:21:34.449835-05:00 AONT init_precache_web_app.cgi 5208 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:21:35.835735-05:00 AONT init_precache_web_app.cgi 5208 - - >>>> [cgi-webapp] Enters - get_device_details() >>>  
+[err] <131>1 2026-01-01T08:21:35.850946-05:00 AONT web_customization_web_app.cgi 5196 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:21:35.851785-05:00 AONT login_web_app.cgi 5192 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T08:21:35.853793-05:00 AONT web_customization_web_app.cgi 5196 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:21:35.858435-05:00 AONT web_customization_web_app.cgi 5196 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:21:35.864113-05:00 AONT web_customization_web_app.cgi 5196 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:21:35.889168-05:00 AONT login_web_app.cgi 5192 - -  login_web_app.cgi method is GET  
+[err] <131>1 2026-01-01T08:21:35.889168-05:00 AONT web_customization_web_app.cgi 5193 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:21:35.889168-05:00 AONT web_customization_web_app.cgi 5193 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:21:35.889168-05:00 AONT web_customization_web_app.cgi 5193 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:21:35.889168-05:00 AONT web_customization_web_app.cgi 5193 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:21:35.889168-05:00 AONT web_customization_web_app.cgi 5193 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:21:35.896590-05:00 AONT web_customization_web_app.cgi 5196 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:21:35.906396-05:00 AONT web_customization_web_app.cgi 5196 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T08:21:35.907947-05:00 AONT main_web_app.cgi 5190 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:21:35.907947-05:00 AONT main_web_app.cgi 5190 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:21:35.907947-05:00 AONT syslog 5190 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:21:35.907947-05:00 AONT web_customization_web_app.cgi 5196 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T08:21:35.907947-05:00 AONT web_customization_web_app.cgi 5193 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T08:21:35.913813-05:00 AONT web_customization_web_app.cgi 5193 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T08:21:36.590403-05:00 AONT init_precache_web_app.cgi 5208 - - >>>> [cgi-webapp] read_output_client_file() !!!   
+[err] <131>1 2026-01-01T08:21:36.591074-05:00 AONT init_precache_web_app.cgi 5208 - - >>>> [cgi-webapp] Exit - get_device_details() !!!  
+[err] <131>1 2026-01-01T08:21:36.716832-05:00 AONT init_precache_web_app.cgi 5208 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:21:36.716832-05:00 AONT init_precache_web_app.cgi 5208 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:21:36.716832-05:00 AONT init_precache_web_app.cgi 5185 - - Parent process completed its job  pid : 5208   
+[err] <131>1 2026-01-01T08:21:36.716832-05:00 AONT init_precache_web_app.cgi 5335 - - ---> connected Device card PID starts --->  
+[err] <131>1 2026-01-01T08:21:36.716832-05:00 AONT init_precache_web_app.cgi 5335 - - [init-cache] No existing file to remove or failed to remove  
+[err] <131>1 2026-01-01T08:21:36.716832-05:00 AONT init_precache_web_app.cgi 5335 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:21:36.868098-05:00 AONT init_precache_web_app.cgi 5335 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:21:36.868098-05:00 AONT init_precache_web_app.cgi 5335 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:21:36.868098-05:00 AONT init_precache_web_app.cgi 5185 - - Parent process completed its job  pid : 5335   
+[err] <131>1 2026-01-01T08:21:37.181939-05:00 AONT main_web_app.cgi 5324 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:21:37.182551-05:00 AONT main_web_app.cgi 5324 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:21:37.183152-05:00 AONT syslog 5324 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:21:37.414380-05:00 AONT main_web_app.cgi 5367 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:21:37.414991-05:00 AONT main_web_app.cgi 5367 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:21:37.415585-05:00 AONT syslog 5367 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:21:37.664013-05:00 AONT init_precache_web_app.cgi 5398 - - Parent CGImain process completed its job  
+[err] <131>1 2026-01-01T08:21:37.669531-05:00 AONT init_precache_web_app.cgi 5430 - - ---> service card PID starts -->  
+[err] <131>1 2026-01-01T08:21:37.669531-05:00 AONT init_precache_web_app.cgi 5430 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:21:37.669531-05:00 AONT init_precache_web_app.cgi 5430 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:21:37.880870-05:00 AONT init_precache_web_app.cgi 5430 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:21:37.880870-05:00 AONT init_precache_web_app.cgi 5430 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:21:37.887464-05:00 AONT init_precache_web_app.cgi 5429 - - Parent process completed its job  pid : 5430   
+[err] <131>1 2026-01-01T08:21:37.888462-05:00 AONT init_precache_web_app.cgi 5431 - - ---> Wi-Fi card PID starts --->  
+[err] <131>1 2026-01-01T08:21:37.888462-05:00 AONT init_precache_web_app.cgi 5431 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:21:37.888462-05:00 AONT init_precache_web_app.cgi 5431 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:21:37.888462-05:00 AONT init_precache_web_app.cgi 5431 - - Failed to get MLOEnabled from Datamodel  
+[err] <131>1 2026-01-01T08:21:38.435874-05:00 AONT init_precache_web_app.cgi 5431 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:21:38.436632-05:00 AONT init_precache_web_app.cgi 5431 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:21:38.445850-05:00 AONT init_precache_web_app.cgi 5429 - - Parent process completed its job  pid : 5431   
+[err] <131>1 2026-01-01T08:21:38.445850-05:00 AONT init_precache_web_app.cgi 5434 - - ---> LAN card PID starts --->  
+[err] <131>1 2026-01-01T08:21:38.445850-05:00 AONT init_precache_web_app.cgi 5434 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:21:38.445850-05:00 AONT init_precache_web_app.cgi 5434 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:21:38.966721-05:00 AONT init_precache_web_app.cgi 5434 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:21:38.967407-05:00 AONT init_precache_web_app.cgi 5434 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:21:38.974467-05:00 AONT init_precache_web_app.cgi 5429 - - Parent process completed its job  pid : 5434   
+[err] <131>1 2026-01-01T08:21:38.974900-05:00 AONT init_precache_web_app.cgi 5435 - - ---> topo card PID starts---->  
+[err] <131>1 2026-01-01T08:21:38.974900-05:00 AONT init_precache_web_app.cgi 5435 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:21:38.974900-05:00 AONT init_precache_web_app.cgi 5435 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:21:40.202815-05:00 AONT init_precache_web_app.cgi 5435 - - >>>> [cgi-webapp] Enters - get_device_details() >>>  
+[err] <131>1 2026-01-01T08:21:40.792969-05:00 AONT init_precache_web_app.cgi 5435 - - >>>> [cgi-webapp] read_output_client_file() !!!   
+[err] <131>1 2026-01-01T08:21:40.792969-05:00 AONT init_precache_web_app.cgi 5435 - - >>>> [cgi-webapp] Exit - get_device_details() !!!  
+[err] <131>1 2026-01-01T08:21:40.882529-05:00 AONT init_precache_web_app.cgi 5435 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:21:40.883229-05:00 AONT init_precache_web_app.cgi 5435 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:21:40.917909-05:00 AONT init_precache_web_app.cgi 5429 - - Parent process completed its job  pid : 5435   
+[err] <131>1 2026-01-01T08:21:40.917909-05:00 AONT init_precache_web_app.cgi 5449 - - ---> connected Device card PID starts --->  
+[err] <131>1 2026-01-01T08:21:40.917909-05:00 AONT init_precache_web_app.cgi 5449 - - [init-cache] File removed successfully  
+[err] <131>1 2026-01-01T08:21:40.917909-05:00 AONT init_precache_web_app.cgi 5449 - - ------>task execution start------>  
+[err] <131>1 2026-01-01T08:21:40.997246-05:00 AONT init_precache_web_app.cgi 5449 - - -------> task completed !!!!--->  
+[err] <131>1 2026-01-01T08:21:40.997246-05:00 AONT init_precache_web_app.cgi 5449 - - ----> fork and write child terminates properly-----  
+[err] <131>1 2026-01-01T08:21:41.008225-05:00 AONT init_precache_web_app.cgi 5429 - - Parent process completed its job  pid : 5449   
+[alert] <129>1 2026-01-01T08:23:43.288086-05:00 AONT syslog 5889 - - ssh: [192.168.1.3]<AdminGPON> login failed  
+[alert] <129>1 2026-01-01T08:23:44.958075-05:00 AONT syslog 5892 - - ssh: [192.168.1.3]<ONTUSER> login failed  
+[alert] <129>1 2026-01-01T08:23:46.671683-05:00 AONT syslog 5895 - - ssh: [192.168.1.3]<support> login failed  
+[alert] <129>1 2026-01-01T08:23:46.671683-05:00 AONT syslog 5895 - - ssh: [192.168.1.3]<support> login failed over max times  
+[alert] <129>1 2026-01-01T08:23:48.029951-05:00 AONT syslog 5902 - - ssh: [192.168.1.3] login failed over max times  
+[alert] <129>1 2026-01-01T08:23:49.389732-05:00 AONT syslog 5903 - - ssh: [192.168.1.3] login failed over max times  
+[alert] <129>1 2026-01-01T08:23:50.754548-05:00 AONT syslog 5904 - - ssh: [192.168.1.3] login failed over max times  
+[alert] <129>1 2026-01-01T08:23:52.103919-05:00 AONT syslog 5912 - - ssh: [192.168.1.3] login failed over max times  
+[alert] <129>1 2026-01-01T08:23:53.463023-05:00 AONT syslog 5917 - - ssh: [192.168.1.3] login failed over max times  
+[alert] <129>1 2026-01-01T08:23:54.827498-05:00 AONT syslog 5919 - - ssh: [192.168.1.3] login failed over max times  
+[err] <131>1 2026-01-01T08:28:12.980568-05:00 AONT login_web_app.cgi 6637 - - Nokia SE_passwd_set_block_plcy has set!  
+[alert] <129>1 2026-01-01T08:28:12.983864-05:00 AONT syslog 6637 - - fscanf no file !  
+[err] <131>1 2026-01-01T08:28:13.247164-05:00 AONT main_web_app.cgi 6694 - - [cgi-webapp] ParentalCtlModeObject returns CFG_RET_SUCCESS  
+[err] <131>1 2026-01-01T08:28:13.247891-05:00 AONT main_web_app.cgi 6694 - - [cgi-webapp] parental_control_mode = OLD  
+[err] <131>1 2026-01-01T08:28:13.248571-05:00 AONT syslog 6694 - - [cgi-webapp]:==>is_result_existed  
+[err] <131>1 2026-01-01T08:28:13.452417-05:00 AONT login_web_app.cgi 6725 - - Nokia SE_passwd_set_block_plcy has set!  
+[err] <131>1 2026-01-01T08:28:13.479066-05:00 AONT login_web_app.cgi 6725 - - Nokia test login begin normalfailtimes =0 , superfailtimes=0 invalidaccountfailtimes=0  
+[err] <131>1 2026-01-01T08:28:13.480757-05:00 AONT login_web_app.cgi 6725 - - Nokia login Normal user!  
+[err] <131>1 2026-01-01T08:28:13.594680-05:00 AONT login_web_app.cgi 6725 - - Nokia login pwdcheckret =0,pcntFailTimes =0,pwaitTime =0!  
+[err] <131>1 2026-01-01T08:28:13.620471-05:00 AONT login_web_app.cgi 6725 - - Numbers in the string:   
+[err] <131>1 2026-01-01T08:28:13.621085-05:00 AONT login_web_app.cgi 6725 - - 1  
+[err] <131>1 2026-01-01T08:28:13.621926-05:00 AONT login_web_app.cgi 6725 - - Numbers in the string:   
+[err] <131>1 2026-01-01T08:28:13.622531-05:00 AONT login_web_app.cgi 6725 - - 1  
+[err] <131>1 2026-01-01T08:28:13.623083-05:00 AONT login_web_app.cgi 6725 - - 2  
+[err] <131>1 2026-01-01T08:28:13.623632-05:00 AONT login_web_app.cgi 6725 - - 3  
+[err] <131>1 2026-01-01T08:28:13.864070-05:00 AONT capabilities_status_web_app.cgi 6766 - - INFO: User type = 0   
+[err] <131>1 2026-01-01T08:28:13.866286-05:00 AONT capabilities_status_web_app.cgi 6766 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:28:13.868345-05:00 AONT capabilities_status_web_app.cgi 6766 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:13.920984-05:00 AONT capabilities_status_web_app.cgi 6766 - - Successfully modified the json content   
+[err] <131>1 2026-01-01T08:28:13.923211-05:00 AONT capabilities_status_web_app.cgi 6766 - - INFO: File path = /tmp/Temp.json   
+[err] <131>1 2026-01-01T08:28:14.974662-05:00 AONT speed_test_tr143_status_web_app.cgi 6809 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T08:28:14.980815-05:00 AONT speed_test_tr143_status_web_app.cgi 6809 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:15.126653-05:00 AONT container_management_status_web_app.cgi 6808 - - RBAC:USER TYPE : 0 cgi container_management_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:28:15.136714-05:00 AONT container_management_status_web_app.cgi 6808 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:15.154220-05:00 AONT container_management_status_web_app.cgi 6808 - - RBAC: ERROR: Authentication failed for user!!!  
+[err] <131>1 2026-01-01T08:28:15.178092-05:00 AONT wan_config_glb_status_web_app.cgi 6810 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:28:15.178092-05:00 AONT wan_config_glb_status_web_app.cgi 6810 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:15.184358-05:00 AONT radio_receiver_status_web_app.cgi 6831 - - RBAC:USER TYPE : 0 cgi radio_receiver_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:28:15.184358-05:00 AONT radio_receiver_status_web_app.cgi 6831 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:15.203663-05:00 AONT radio_receiver_status_web_app.cgi 6831 - - RBAC: ERROR: Authentication failed for user!!!  
+[err] <131>1 2026-01-01T08:28:15.218147-05:00 AONT device_home_nw_client_status_web_app.cgi 6805 - - RBAC:USER TYPE : 0 cgi device_home_nw_client_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:28:15.223538-05:00 AONT device_home_nw_client_status_web_app.cgi 6805 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:15.234832-05:00 AONT web_customization_web_app.cgi 6811 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:28:15.234832-05:00 AONT web_customization_web_app.cgi 6811 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:28:15.234832-05:00 AONT web_customization_web_app.cgi 6811 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:28:15.264206-05:00 AONT web_customization_web_app.cgi 6811 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:28:15.271998-05:00 AONT web_customization_web_app.cgi 6811 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:15.294429-05:00 AONT web_customization_web_app.cgi 6811 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T08:28:15.297022-05:00 AONT dashboard_status_web_app.cgi 6814 - - RBAC:USER TYPE : 0 cgi dashboard_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:28:15.306187-05:00 AONT dashboard_status_web_app.cgi 6814 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:15.333250-05:00 AONT web_customization_web_app.cgi 6811 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T08:28:15.559654-05:00 AONT speed_test_tr143_status_web_app.cgi 6988 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T08:28:15.562459-05:00 AONT speed_test_tr143_status_web_app.cgi 6988 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:19.494484-05:00 AONT overview_status_web_app.cgi 7063 - - RBAC:USER TYPE : 0 cgi overview_status_web_app.cgi?cache   
+[err] <131>1 2026-01-01T08:28:19.497944-05:00 AONT overview_status_web_app.cgi 7063 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:19.514944-05:00 AONT overview_status_web_app.cgi 7063 - - [cgi-webapp]: Starting overview_status_web_app.cgi >>>  
+[err] <131>1 2026-01-01T08:28:20.773295-05:00 AONT pon_status_web_app.cgi 7098 - - RBAC:USER TYPE : 0 cgi pon_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:28:20.776781-05:00 AONT pon_status_web_app.cgi 7098 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:21.249064-05:00 AONT wan_config_glb_status_web_app.cgi 7129 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:28:21.252268-05:00 AONT wan_config_glb_status_web_app.cgi 7129 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:23.030676-05:00 AONT show_wan_status_web_app.cgi 7161 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv6   
+[err] <131>1 2026-01-01T08:28:23.033727-05:00 AONT show_wan_status_web_app.cgi 7161 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:23.042308-05:00 AONT wan_config_glb_status_web_app.cgi 7164 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:28:23.046123-05:00 AONT wan_config_glb_status_web_app.cgi 7164 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:23.068563-05:00 AONT show_wan_status_web_app.cgi 7160 - - RBAC:USER TYPE : 0 cgi show_wan_status_web_app.cgi?ipv4   
+[err] <131>1 2026-01-01T08:28:23.071473-05:00 AONT show_wan_status_web_app.cgi 7160 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:23.078238-05:00 AONT statistics_status_web_app.cgi 7162 - - RBAC:USER TYPE : 0 cgi statistics_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:28:23.081939-05:00 AONT statistics_status_web_app.cgi 7162 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:47.073199-05:00 AONT password_status_web_app.cgi 7439 - - RBAC:USER TYPE : 0 cgi password_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:28:47.076583-05:00 AONT password_status_web_app.cgi 7439 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:47.107514-05:00 AONT password_status_web_app.cgi 7439 - - AccountNumer:1  
+[err] <131>1 2026-01-01T08:28:47.118355-05:00 AONT password_status_web_app.cgi 7439 - - AccountNumer:2  
+[err] <131>1 2026-01-01T08:28:47.118939-05:00 AONT password_status_web_app.cgi 7439 - - AccountNumer:3  
+[err] <131>1 2026-01-01T08:28:47.120528-05:00 AONT password_status_web_app.cgi 7439 - - AccountNumer:1  
+[err] <131>1 2026-01-01T08:28:47.121137-05:00 AONT password_status_web_app.cgi 7439 - - AccountNumer:2  
+[err] <131>1 2026-01-01T08:28:47.121695-05:00 AONT password_status_web_app.cgi 7439 - - AccountNumer:3  
+[err] <131>1 2026-01-01T08:28:48.928678-05:00 AONT diag_status_web_app.cgi 7470 - - RBAC:USER TYPE : 0 cgi diag_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:28:48.931408-05:00 AONT diag_status_web_app.cgi 7470 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:50.408329-05:00 AONT log_status_web_app.cgi 7501 - - RBAC:USER TYPE : 0 cgi log_status_web_app.cgi?info   
+[err] <131>1 2026-01-01T08:28:50.411672-05:00 AONT log_status_web_app.cgi 7501 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:28:50.748782-05:00 AONT log_status_web_app.cgi 7538 - - RBAC:USER TYPE : 0 cgi log_status_web_app.cgi?vlog_glb   
+[err] <131>1 2026-01-01T08:28:50.751485-05:00 AONT log_status_web_app.cgi 7538 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:29:14.318857-05:00 AONT web_customization_web_app.cgi 7702 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:29:14.320248-05:00 AONT web_customization_web_app.cgi 7702 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:29:14.321511-05:00 AONT web_customization_web_app.cgi 7702 - - >>>> [cgi-webapp]:SVG File not exists <<<<   
+[err] <131>1 2026-01-01T08:29:14.334806-05:00 AONT web_customization_web_app.cgi 7702 - - [capability-webapp]: Selcting the object ONT Finally from [get_object_to_be_selected_for_hw]  
+[err] <131>1 2026-01-01T08:29:14.337000-05:00 AONT web_customization_web_app.cgi 7702 - - [capability-webapp]:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:29:14.341292-05:00 AONT wan_config_glb_status_web_app.cgi 7698 - - RBAC:USER TYPE : 0 cgi wan_config_glb_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:29:14.345169-05:00 AONT wan_config_glb_status_web_app.cgi 7698 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:29:14.348419-05:00 AONT container_management_status_web_app.cgi 7701 - - RBAC:USER TYPE : 0 cgi container_management_status_web_app.cgi   
+[err] <131>1 2026-01-01T08:29:14.352300-05:00 AONT container_management_status_web_app.cgi 7701 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:29:14.368449-05:00 AONT web_customization_web_app.cgi 7702 - - chooseLanguage JSON object written to: /tmp/chooseLanguage.json  
+[err] <131>1 2026-01-01T08:29:14.374609-05:00 AONT web_customization_web_app.cgi 7702 - - >>>> [cgi-webapp]: File exists and copying to buffer <<<<   
+[err] <131>1 2026-01-01T08:29:14.378310-05:00 AONT log_status_web_app.cgi 7705 - - RBAC:USER TYPE : 0 cgi log_status_web_app.cgi?info   
+[err] <131>1 2026-01-01T08:29:14.385709-05:00 AONT container_management_status_web_app.cgi 7701 - - RBAC: ERROR: Authentication failed for user!!!  
+[err] <131>1 2026-01-01T08:29:14.387284-05:00 AONT log_status_web_app.cgi 7705 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:29:14.417750-05:00 AONT speed_test_tr143_status_web_app.cgi 7697 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T08:29:14.423454-05:00 AONT speed_test_tr143_status_web_app.cgi 7697 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:29:14.869455-05:00 AONT speed_test_tr143_status_web_app.cgi 7860 - - RBAC:USER TYPE : 0 cgi speed_test_tr143_status_web_app.cgi?v=diagnostic_status   
+[err] <131>1 2026-01-01T08:29:14.873395-05:00 AONT speed_test_tr143_status_web_app.cgi 7860 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  
+[err] <131>1 2026-01-01T08:29:14.894813-05:00 AONT log_status_web_app.cgi 7862 - - RBAC:USER TYPE : 0 cgi log_status_web_app.cgi?vlog_glb   
+[err] <131>1 2026-01-01T08:29:14.901018-05:00 AONT log_status_web_app.cgi 7862 - - RBAC:Support OPID : ALCL from function [get_supported_opid_from_map_file]  

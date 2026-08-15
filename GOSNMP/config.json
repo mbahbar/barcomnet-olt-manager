@@ -1,0 +1,14 @@
+{
+  "architecture": "amd64",
+  "config": {
+    "Entrypoint": ["/app/snmp-olt-zte"],
+    "WorkingDir": "/app",
+    "ExposedPorts": { "8081/tcp": {} }
+  },
+  "created": "2026-08-07T15:00:00Z",
+  "os": "linux",
+  "rootfs": {
+    "type": "layers",
+    "diff_ids": ["sha256:c3b6f183b3c13251e39d93334f2a79469bd9afa554eb2ffbad50d74664ba3ea1"]
+  }
+}
